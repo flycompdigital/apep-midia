@@ -5,7 +5,7 @@ e chama gerar(). Saídas: slideN.jpg (carrossel Instagram, com "Arraste" e numer
 resumo.jpg (Facebook/LinkedIn), carrossel.pdf (LinkedIn, sem "Arraste"/numeração),
 story.jpg, reel.mp4 e reel-capa.jpg (sem "Arraste"/numeração).
 """
-import asyncio, pathlib, shutil, subprocess
+import asyncio, pathlib, shutil, subprocess, sys, tempfile
 from playwright.async_api import async_playwright
 
 SOCIAL = pathlib.Path(__file__).parent.resolve()
@@ -83,11 +83,17 @@ async def _render(b, html, saida, w, h, pasta):
     await pg.close()
 
 
-def _video(frames, saida, dur=5.0, fade=0.6):
+def _video(frames, saida, dur=5.0, fade=0.6, estilo="civico"):
+    """Vídeo com xfade e trilha original de fundo (musica/trilha.py)."""
     ins, filt = [], []
     for fr in frames:
         ins += ["-loop", "1", "-framerate", "30", "-t", str(dur), "-i", str(fr)]
-    ins += ["-f", "lavfi", "-t", "60", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
+    total_ = dur * len(frames) - fade * (len(frames) - 1)
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "musica"))
+    from trilha import gerar_trilha
+    wav = pathlib.Path(tempfile.mkdtemp()) / "trilha.wav"
+    gerar_trilha(total_, wav, estilo)
+    ins += ["-i", str(wav)]
     prev, off = "[0:v]", 0.0
     for i in range(1, len(frames)):
         off += dur - fade
@@ -99,7 +105,7 @@ def _video(frames, saida, dur=5.0, fade=0.6):
     cmd = ["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", ";".join(filt),
            "-map", "[vout]", "-map", f"{len(frames)}:a", "-t", f"{total:.2f}",
            "-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high", "-crf", "20", "-r", "30",
-           "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(saida)]
+           "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(saida)]
     subprocess.run(cmd, check=True)
 
 
