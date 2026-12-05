@@ -1,0 +1,57 @@
+ROTEIRO — LUMINAT21 | APEP BRASIL | 35 SEGUNDOS
+v1 · 05/12/2026
+
+Formato: vídeo vertical 9:16
+Duração: aproximadamente 35 segundos
+Idioma: português do Brasil (pt-BR)
+Apresentador: avatar de banco do HeyGen (não usar os avatares do Marcus): mulher brasileira de 30 a 45 anos, aparência acolhedora e natural, roupa simples em tom claro ou verde-água; voz feminina em português do Brasil, tom acolhedor, calmo e próximo; sem tom de pena nem de drama
+Estilo: limpo e luminoso, motion graphics nas cores do LuminaT21 (creme #FBF6EE de fundo, verde-água #1A8580, verde profundo #0F6A5E, dourado #EAB12F, coração #E2574C)
+Trilha: instrumental de fundo, suave e esperançosa, em volume baixo sob a narração
+Legendas: inseridas pelo HeyGen, em português
+
+ASSETS ANEXADOS (usar exatamente estes arquivos, sem redesenhar):
+- luminat21-logo.png: logo do LuminaT21 (versão para fundo escuro).
+- familias-ilustracao.jpg: ilustração das famílias T21. Usar como está, sem recortar rostos.
+- apep-logo.png: logo da APEP Brasil (texto branco: usar sobre fundo escuro).
+- qrcode-luminat21.png: QR code que abre luminat21.org. Mostrar inteiro, reto, com a borda branca, grande e parado por pelo menos 3 segundos. Não recortar, distorcer nem animar.
+
+GLOSSÁRIO DE PRONÚNCIA (Brand Glossary):
+LuminaT21 = Lúmina Tê vinte e um
+T21 = Tê vinte e um
+Lumina = Lúmina
+APEP = A-pépi
+luminat21.org = lúmina tê vinte e um ponto órg
+
+CENA 1 — ABERTURA | 0–6s
+NARRAÇÃO: Chegou o diagnóstico de síndrome de Down. E com ele, um monte de perguntas.
+TEXTOS NA TELA: E agora? / Por onde começo? / A quem procurar?
+VISUAL: Fundo creme, as três perguntas aparecendo uma a uma em balões verde-água. Sem fotos de pessoas reais nem de crianças.
+
+CENA 2 — A LUMINA | 6–15s
+NARRAÇÃO: A Lumina é a assistente gratuita das famílias Tê vinte e um. Responde a qualquer hora, em linguagem simples, com um guia para cada fase da vida.
+TEXTOS NA TELA: Lumina · acolhimento 24h, gratuita / Do primeiro mês ao envelhecimento
+VISUAL: Apresentador em plano médio, com o rosto livre. Ao lado, um balão de conversa estilizado com a pergunta "Quando começar a estimulação precoce?" e a resposta aparecendo. Logo do LuminaT21 no topo.
+
+CENA 3 — CUIDADO | 15–21s
+NARRAÇÃO: Ela orienta e encaminha, mas não substitui médicos e terapeutas. E não pede os seus dados para conversar.
+TEXTOS NA TELA: Não substitui médicos e terapeutas / Conversa sem pedir dados pessoais
+VISUAL: Dois cartões com borda dourada, ícone de estetoscópio e ícone de cadeado, acendendo conforme a fala.
+
+CENA 4 — O GRUPO | 21–28s
+NARRAÇÃO: E você não está sozinho. Pela Lumina, você entra no grupo de famílias da Zona Leste de São Paulo, para trocar experiências com quem vive o mesmo caminho.
+TEXTOS NA TELA: Grupo de famílias T21 · Zona Leste de SP
+VISUAL: A ilustração das famílias (familias-ilustracao.jpg) em destaque, com leve zoom lento.
+
+CENA 5 — CONVITE | 28–35s
+NARRAÇÃO: Acesse lúmina tê vinte e um ponto órg e instale no seu celular. Uma iniciativa da APEP Brasil. A luz do amor, a força da inclusão.
+TEXTOS NA TELA: luminat21.org / Escaneie e converse com a Lumina / A luz do amor ♥ a força da inclusão
+VISUAL: Logo do LuminaT21, QR code literal e "luminat21.org" em destaque. Logo da APEP pequeno no canto inferior.
+RODAPÉ FIXO NESTA CENA (texto pequeno): A Lumina orienta e encaminha, mas não substitui médicos e terapeutas.
+
+O QUE NÃO DIZER NEM MOSTRAR:
+- Fotos ou vídeos de crianças ou pessoas reais (usar só a ilustração anexada).
+- "Doença", "portador", "sofre de" ou qualquer termo que trate a síndrome de Down como doença.
+- Promessa de diagnóstico, tratamento ou cura.
+- Partidos, políticos ou críticas a governos.
+
+PUBLICAÇÃO NO INSTAGRAM: ativar "Rótulo de IA" nas opções avançadas, pois o apresentador é um avatar realista gerado por IA.

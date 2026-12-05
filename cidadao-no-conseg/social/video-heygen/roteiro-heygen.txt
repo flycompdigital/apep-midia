@@ -1,54 +1,68 @@
-ROTEIRO — CIDADÃO NO CONSEG | APEP BRASIL | 30 SEGUNDOS
+ROTEIRO — CIDADÃO NO CONSEG | APEP BRASIL | 42 SEGUNDOS
+v3 · 05/12/2026
 
 Formato: vídeo vertical 9:16
-Duração: aproximadamente 30 segundos
+Duração: aproximadamente 42 segundos
 Idioma: português do Brasil (pt-BR)
-Apresentador: avatar já criado (blazer azul), voz em português do Brasil, tom calmo, próximo e cidadão; sem tom de medo nem de protesto
+Apresentador: avatar do Marcus Pontes de terno preto, voz em português do Brasil, tom calmo, firme e cidadão; sem tom de medo nem de protesto
 Estilo: institucional, limpo, motion graphics nas cores da APEP (azul-marinho #17212d, dourado #e3a630, verde #06543c, fundo claro #f7f4ec)
+Trilha: instrumental de fundo, leve e esperançosa, em volume baixo sob a narração (Reels da APEP sempre com trilha)
+Legendas: inseridas pelo HeyGen, em português
 
 ASSETS ANEXADOS (usar exatamente estes arquivos, sem redesenhar):
 - cidadao-no-conseg-logo.png: logo do Cidadão no CONSEG (texto branco: usar sobre fundo escuro).
 - apep-logo.png: logo da APEP Brasil (texto branco: usar sobre fundo escuro).
+- mwl-logo.png: logo do MWL.camera (mantenedora).
+- odl-logo.png: logo do ODL.camera, Totem Olho de Lince (mantenedora).
 - qrcode-conseg.png: QR code que abre cidadaonoconseg.com.br. Mostrar inteiro, reto, com a borda branca, grande e parado por pelo menos 3 segundos. Não recortar, distorcer nem animar.
 
 GLOSSÁRIO DE PRONÚNCIA (Brand Glossary):
 CONSEG = Consségue
+CONSEGs = Consségues
 APEP = A-pépi
+MWL.camera = eme dáblio ele ponto câmera
+ODL.camera = ó dê éle ponto câmera
 cidadaonoconseg.com.br = cidadão no conseg ponto com ponto bê érre
 
-CENA 1 — ABERTURA | 0–5s
-NARRAÇÃO: Poste apagado, árvore cobrindo a luz, carro abandonado. A sua rua sabe o que precisa.
-TEXTOS NA TELA: 💡 Poste apagado / 🌳 Árvore cobrindo a luz / 🚗 Veículo abandonado
+CENA 1 — A RUA | 0–6s
+NARRAÇÃO: Rua escura, ponto de risco na esquina, pedido de mais rondas. Quem mora na rua sabe onde mora o problema.
+TEXTOS NA TELA: 🔦 Rua escura / ⚠️ Ponto de risco / 🚓 Pedido de rondas
 VISUAL: Motion graphics simples, ícones aparecendo um a um sobre fundo azul-marinho. Sem fotos de pessoas, casas ou placas reais.
 
-CENA 2 — O CONSEG | 5–11s
-NARRAÇÃO: Todo mês, a comunidade e as polícias se reúnem no CONSEG da sua região. E quem chega com a pauta organizada é ouvido com mais força.
-TEXTOS NA TELA: CONSEG: comunidade e polícias, todo mês
-VISUAL: Apresentador em plano médio, com o rosto livre. Overlay discreto com o texto. Sem fardas, viaturas ou brasões.
+CENA 2 — OS TUTORES | 6–14s
+NARRAÇÃO: Os tutores do Vizinhança Solidária já fazem a ponte entre a rua e a Polícia Militar. O Cidadão no CONSEG dá a eles uma ferramenta para registrar e organizar essas demandas.
+TEXTOS NA TELA: Tutores do Vizinhança Solidária / Demandas registradas e organizadas
+VISUAL: Apresentador em plano médio, com o rosto livre. Overlay discreto com os textos. Sem fardas, viaturas ou brasões.
 
-CENA 3 — COMO FUNCIONA | 11–20s
-NARRAÇÃO: O Cidadão no CONSEG ajuda a sua rua a se organizar com um tutor, registrar as demandas e levar a pauta à reunião.
+CENA 3 — SEGURANÇA EM PRIMEIRO LUGAR | 14–21s
+NARRAÇÃO: Segurança em primeiro lugar. Mas a rua também cobra iluminação, poda de árvore, buraco, carro abandonado. Tudo no mesmo lugar.
+TEXTOS NA TELA: Segurança · Iluminação · Poda · Buraco · Veículo abandonado
+VISUAL: Etiquetas com borda dourada, a de "Segurança" maior e em destaque, as outras aparecendo em seguida.
+
+CENA 4 — NO CONSEG | 21–30s
+NARRAÇÃO: Na reunião mensal do CONSEG, a pauta chega pronta: o que é novo, o que ainda espera resposta e há quanto tempo. Mais organização e dados para o CONSEG trabalhar melhor.
 TEXTOS NA TELA:
-1. Organize a rua
-2. Registre as demandas
-3. Leve ao CONSEG
-VISUAL: Três passos em cartões com borda dourada, acendendo conforme a fala. Logo do Cidadão no CONSEG no topo.
+1. Pauta da reunião pronta
+2. Demandas pendentes para reiterar
+3. Dados por bairro e por órgão
+VISUAL: Três cartões acendendo conforme a fala. Logo do Cidadão no CONSEG no topo.
 
-CENA 4 — QUEM MANTÉM | 20–25s
-NARRAÇÃO: Uma iniciativa da APEP Brasil: apartidária e sem verba pública. O povo pelo povo.
-TEXTOS NA TELA: Apartidária · 0% de verba pública
-VISUAL: Logo da APEP Brasil sobre fundo azul-marinho.
+CENA 5 — QUEM MANTÉM | 30–36s
+NARRAÇÃO: Uma iniciativa da APEP Brasil, apartidária e sem verba pública, mantida pelo MWL.camera e pelo ODL.camera. O povo pelo povo.
+TEXTOS NA TELA: Apartidária · 0% de verba pública / Mantenedoras: MWL.camera · ODL.camera
+VISUAL: Logo da APEP Brasil sobre fundo azul-marinho; abaixo, pequenos e lado a lado, os logos do MWL.camera e do ODL.camera.
 
-CENA 5 — CONVITE | 25–30s
-NARRAÇÃO: Leve o Cidadão no CONSEG para a sua rua. Acesse cidadão no conseg ponto com ponto bê érre.
+CENA 6 — CONVITE | 36–42s
+NARRAÇÃO: É tutor ou quer cuidar da sua rua? Acesse cidadão no conseg ponto com ponto bê érre.
 TEXTOS NA TELA: cidadaonoconseg.com.br / Escaneie para conhecer
 VISUAL: Logo do Cidadão no CONSEG, QR code literal e "cidadaonoconseg.com.br" em destaque.
-RODAPÉ FIXO NESTA CENA (texto pequeno): Iniciativa da sociedade civil. Não é canal oficial do Governo nem dos CONSEGs. Em emergência, ligue 190.
+RODAPÉ FIXO NESTA CENA (texto pequeno): Iniciativa da sociedade civil. Não é canal oficial do Governo, da Polícia nem dos CONSEGs. Em emergência, ligue 190.
 
 O QUE NÃO DIZER NEM MOSTRAR:
-- Que é um serviço oficial do Governo, da Polícia ou dos CONSEGs.
-- Partidos, políticos ou críticas a governos.
-- "Monitoramento" ou promessa de segurança.
+- Que é um serviço oficial do Governo, da Polícia ou dos CONSEGs, ou que substitui o boletim de ocorrência ou o 190.
+- Partidos, políticos ou críticas a governos ou à polícia.
+- "Monitoramento", "denúncia" ou promessa de segurança.
 - Fardas, viaturas, brasões ou pessoas reais.
 
 PUBLICAÇÃO NO INSTAGRAM: ativar "Rótulo de IA" nas opções avançadas, pois o apresentador é um avatar realista gerado por IA.
+Soltar só depois que o sistema estiver 100% implantado.
