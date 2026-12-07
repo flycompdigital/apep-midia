@@ -60,7 +60,7 @@ async def _render(b, html, saida, w, h, pasta):
     await pg.close()
 
 
-def _video(frames, saida, dur=5.0, fade=0.6, estilo="acolhedor"):
+def _video(frames, saida, dur=5.0, fade=0.6, estilo="acolhedor", seed=21):
     """Vídeo com xfade e trilha original de fundo (musica/trilha.py)."""
     ins, filt = [], []
     for fr in frames:
@@ -69,7 +69,7 @@ def _video(frames, saida, dur=5.0, fade=0.6, estilo="acolhedor"):
     sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "musica"))
     from trilha import gerar_trilha
     wav = pathlib.Path(tempfile.mkdtemp()) / "trilha.wav"
-    gerar_trilha(total_, wav, estilo)
+    gerar_trilha(total_, wav, estilo, seed=seed)
     ins += ["-i", str(wav)]
     prev, off = "[0:v]", 0.0
     for i in range(1, len(frames)):
@@ -84,7 +84,7 @@ def _video(frames, saida, dur=5.0, fade=0.6, estilo="acolhedor"):
                     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(saida)], check=True)
 
 
-def gerar(pasta, slides, resumo, story, reel):
+def gerar(pasta, slides, resumo, story, reel, estilo="acolhedor", seed=21):
     pasta = pathlib.Path(pasta)
     tmp = pasta / "_tmp"; tmp.mkdir(exist_ok=True)
     for nome, origem in ATIVOS.items():
@@ -107,9 +107,12 @@ def gerar(pasta, slides, resumo, story, reel):
     from PIL import Image
     ims = [Image.open(tmp / f"pdf{i}.jpg").convert("RGB") for i in range(1, n + 1)]
     ims[0].save(pasta / "carrossel.pdf", save_all=True, append_images=ims[1:], resolution=144)
+    for i in range(1, n + 1):  # telas limpas (sem "Arraste"/numeração) para o post de várias fotos do Facebook
+        shutil.copy(tmp / f"pdf{i}.jpg", pasta / f"fb-slide{i}.jpg")
+        shutil.copy(tmp / f"pdf{i}.html", pasta / f"limpo-slide{i}.html")
     frames = [tmp / f"reel{i}.jpg" for i in range(1, len(reel) + 1)]
     shutil.copy(frames[0], pasta / "reel-capa.jpg")
     for i in range(1, len(reel) + 1):
         shutil.copy(tmp / f"reel{i}.html", pasta / f"reel{i}.html")
-    _video(frames, pasta / "reel.mp4")
+    _video(frames, pasta / "reel.mp4", estilo=estilo, seed=seed)
     shutil.rmtree(tmp)

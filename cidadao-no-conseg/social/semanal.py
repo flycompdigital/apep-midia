@@ -83,7 +83,7 @@ async def _render(b, html, saida, w, h, pasta):
     await pg.close()
 
 
-def _video(frames, saida, dur=5.0, fade=0.6, estilo="civico"):
+def _video(frames, saida, dur=5.0, fade=0.6, estilo="civico", seed=21):
     """Vídeo com xfade e trilha original de fundo (musica/trilha.py)."""
     ins, filt = [], []
     for fr in frames:
@@ -92,7 +92,7 @@ def _video(frames, saida, dur=5.0, fade=0.6, estilo="civico"):
     sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "musica"))
     from trilha import gerar_trilha
     wav = pathlib.Path(tempfile.mkdtemp()) / "trilha.wav"
-    gerar_trilha(total_, wav, estilo)
+    gerar_trilha(total_, wav, estilo, seed=seed)
     ins += ["-i", str(wav)]
     prev, off = "[0:v]", 0.0
     for i in range(1, len(frames)):
@@ -109,7 +109,7 @@ def _video(frames, saida, dur=5.0, fade=0.6, estilo="civico"):
     subprocess.run(cmd, check=True)
 
 
-def gerar(pasta, slides, resumo, story, reel):
+def gerar(pasta, slides, resumo, story, reel, estilo="civico", seed=21):
     """slides: lista de (corpo_html); resumo/story: corpo_html; reel: lista de corpo_html."""
     pasta = pathlib.Path(pasta)
     for f in ["cidadao-no-conseg-assinatura.svg", "apep-escudo.png"]:
@@ -124,7 +124,7 @@ def gerar(pasta, slides, resumo, story, reel):
             for i, c in enumerate(slides, 1):
                 dir_ = (f"Arraste →&nbsp;&nbsp;{i}/{n}" if i < n else f"{i}/{n}")
                 await _render(b, tela(c, dir_), pasta / f"slide{i}.jpg", 1080, 1350, pasta)
-                # versão limpa para o PDF do LinkedIn
+                # versão limpa (sem "Arraste"/numeração): Facebook, LinkedIn e PDF de reserva
                 await _render(b, tela(c, "cidadaonoconseg.com.br"), tmp / f"pdf{i}.jpg", 1080, 1350, tmp)
             await _render(b, tela(resumo, "Apartidária · 0% verba pública"), pasta / "resumo.jpg", 1080, 1350, pasta)
             await _render(b, tela(story, "cidadaonoconseg.com.br", "vertical"), pasta / "story.jpg", 1080, 1920, pasta)
@@ -138,9 +138,13 @@ def gerar(pasta, slides, resumo, story, reel):
     from PIL import Image
     ims = [Image.open(tmp / f"pdf{i}.jpg").convert("RGB") for i in range(1, n + 1)]
     ims[0].save(pasta / "carrossel.pdf", save_all=True, append_images=ims[1:], resolution=144)
+    for i in range(1, n + 1):
+        shutil.copy(tmp / f"pdf{i}.jpg", pasta / f"fb-slide{i}.jpg")
+        shutil.copy(tmp / f"pdf{i}.jpg", pasta / f"li-slide{i}.jpg")
+        shutil.copy(tmp / f"pdf{i}.html", pasta / f"limpo-slide{i}.html")
     frames = [tmp / f"reel{i}.jpg" for i in range(1, len(reel) + 1)]
     shutil.copy(frames[0], pasta / "reel-capa.jpg")
     for i, fr in enumerate(frames, 1):
         (pasta / f"reel{i}.html").write_text((tmp / f"reel{i}.html").read_text(encoding="utf-8"), encoding="utf-8")
-    _video(frames, pasta / "reel.mp4")
+    _video(frames, pasta / "reel.mp4", estilo=estilo, seed=seed)
     shutil.rmtree(tmp)
