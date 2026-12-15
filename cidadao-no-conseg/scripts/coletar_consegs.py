@@ -11,7 +11,7 @@ import base64, io, json, pathlib, re, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
-BASE = "http://www.ssp.sp.gov.br/conseg/api/v1/ConsegGerenciador/"
+BASE = "https://www.ssp.sp.gov.br/conseg/api/v1/ConsegGerenciador/"
 DADOS = pathlib.Path(__file__).resolve().parents[1] / "dados-ssp"
 SAIDA = DADOS / "consegs.json"
 FOTOS = DADOS / "presidentes"
