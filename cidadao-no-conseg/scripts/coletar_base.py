@@ -60,7 +60,9 @@ def url_arquivo(arquivo_id):
     if not r or not r.get("data"):
         return None
     p = urllib.parse.urlsplit(r["data"])
-    return urllib.parse.urlunsplit((p.scheme, p.netloc, urllib.parse.quote(p.path), p.query, p.fragment))
+    # A porta 80 do portal da SSP deixou de responder (dez/2026): arquivos dela vão por https.
+    esquema = "https" if p.netloc.endswith("ssp.sp.gov.br") else p.scheme
+    return urllib.parse.urlunsplit((esquema, p.netloc, urllib.parse.quote(p.path), p.query, p.fragment))
 
 
 def texto_pdf(caminho):
