@@ -15,7 +15,7 @@ Uso: python3 cidadao-no-conseg/scripts/coletar_base.py
 import html, json, urllib.error, pathlib, re, shutil, subprocess, sys, tempfile, time, unicodedata, urllib.parse, urllib.request, zipfile
 from datetime import datetime, timezone
 
-BASE = "http://www.ssp.sp.gov.br/conseg/v1/DownloadGerenciador/"
+BASE = "https://www.ssp.sp.gov.br/conseg/v1/DownloadGerenciador/"
 RAIZ = pathlib.Path(__file__).resolve().parents[1]
 LISTA = RAIZ / "dados-ssp" / "base-conhecimento.json"
 TRECHOS = RAIZ / "dados-ssp" / "base-trechos.json"
@@ -60,7 +60,9 @@ def url_arquivo(arquivo_id):
     if not r or not r.get("data"):
         return None
     p = urllib.parse.urlsplit(r["data"])
-    return urllib.parse.urlunsplit((p.scheme, p.netloc, urllib.parse.quote(p.path), p.query, p.fragment))
+    # A porta 80 do portal da SSP deixou de responder (dez/2026): arquivos dela vão por https.
+    esquema = "https" if p.netloc.endswith("ssp.sp.gov.br") else p.scheme
+    return urllib.parse.urlunsplit((esquema, p.netloc, urllib.parse.quote(p.path), p.query, p.fragment))
 
 
 def texto_pdf(caminho):

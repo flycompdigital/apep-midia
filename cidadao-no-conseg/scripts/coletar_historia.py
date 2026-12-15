@@ -9,7 +9,7 @@ Uso: python3 cidadao-no-conseg/scripts/coletar_historia.py
 import html, json, pathlib, re, urllib.request
 from datetime import datetime, timezone
 
-URL = "http://www.ssp.sp.gov.br/conseg/v1/HistoriaGerenciador/GetByPortal"
+URL = "https://www.ssp.sp.gov.br/conseg/v1/HistoriaGerenciador/GetByPortal"
 DADOS = pathlib.Path(__file__).resolve().parents[1] / "dados-ssp"
 
 
