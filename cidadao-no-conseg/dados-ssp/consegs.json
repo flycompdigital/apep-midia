@@ -1,7 +1,7 @@
 {
  "fonte": "Coordenadoria Estadual dos CONSEG - SSP-SP (portal público)",
  "url": "http://www.ssp.sp.gov.br/conseg/portal/conseg/localize/null",
- "atualizadoEm": "2026-11-30T19:19:14+00:00",
+ "atualizadoEm": "2026-12-15T02:12:19+00:00",
  "municipios": [
   {
    "id": 3,
@@ -160,6 +160,14 @@
    "nome": "CACONDE"
   },
   {
+   "id": 100,
+   "nome": "CAFELÂNDIA"
+  },
+  {
+   "id": 103,
+   "nome": "CAIUÁ"
+  },
+  {
    "id": 104,
    "nome": "CAJAMAR"
   },
@@ -170,6 +178,10 @@
   {
    "id": 109,
    "nome": "CAMPINAS"
+  },
+  {
+   "id": 110,
+   "nome": "CAMPO LIMPO PAULISTA"
   },
   {
    "id": 111,
@@ -296,10 +308,6 @@
    "nome": "EMBU"
   },
   {
-   "id": 170,
-   "nome": "EMBU-GUAÇU"
-  },
-  {
    "id": 172,
    "nome": "ENGENHEIRO COELHO"
   },
@@ -346,10 +354,6 @@
   {
    "id": 203,
    "nome": "GUAPIARA"
-  },
-  {
-   "id": 202,
-   "nome": "GUAPIAÇU"
   },
   {
    "id": 211,
@@ -544,6 +548,10 @@
    "nome": "LINS"
   },
   {
+   "id": 309,
+   "nome": "LORENA"
+  },
+  {
    "id": 310,
    "nome": "LOURDES"
   },
@@ -568,6 +576,10 @@
    "nome": "MANDURI"
   },
   {
+   "id": 326,
+   "nome": "MARACAÍ"
+  },
+  {
    "id": 332,
    "nome": "MATÃO"
   },
@@ -586,6 +598,10 @@
   {
    "id": 338,
    "nome": "MINEIROS DO TIETÊ"
+  },
+  {
+   "id": 342,
+   "nome": "MIRANTE DO PARANAPANEMA"
   },
   {
    "id": 345,
@@ -798,6 +814,10 @@
   {
    "id": 465,
    "nome": "PRESIDENTE BERNARDES"
+  },
+  {
+   "id": 466,
+   "nome": "PRESIDENTE EPITÁCIO"
   },
   {
    "id": 467,
@@ -1183,17 +1203,7 @@
    },
    "idMunicipio": 3,
    "municipio": "AGUAÍ",
-   "reunioes": [
-    {
-     "data": "2026-12-08T17:00:00",
-     "local": "Espaço Luz",
-     "endereco": "Rua Treze de Maio, Nº 403 - Centro - Aguaí",
-     "cep": "13860000",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "SUELI APARECIDA CARDOSO",
@@ -1361,17 +1371,7 @@
    },
    "idMunicipio": 19,
    "municipio": "AMERICANA",
-   "reunioes": [
-    {
-     "data": "2026-12-03T18:00:00",
-     "local": "Câmara Municipal de Americana; Sala Carlos Fonseca",
-     "endereco": "Avenida Monsenhor Bruno Nardini, Nº 1835 - Jardim Miriam - Americana",
-     "cep": "13469070",
-     "online": false,
-     "link": "https://www.google.com/maps/place/Av.+Monsenhor+Bruno+Nardini,+1835+-+Jardim+Miriam,+Americana+-+SP,+13469-070/@-22.7455105,-47.3558373,17z/data=!3m1!4b1!4m6!3m5!1s0x94c89be85408988b:0x1b0a27d6323059a9!8m2!3d-22.7455155!4d-47.353257!16s%2Fg%2F11f03mhxy5?authuser=0&entry=ttu",
-     "pauta": "1. Palavra do presidente do CONSEG introduzindo os trabalhos; 2. Apresentação do 19º BPM/I da Policia Militar de SP; 3. Apresentação da Polícia Civil de SP; 4. Apresentação da Guarda Armada Municipal, GAMA; 5. Palavras dos Tutores dos grupos de Vizinhança Solidária; 6. Considerações do CONSEG Americana; 7. Palavra aberta da população sobre assuntos de segurança; 8. Encerramento e agradecimento."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "JOAO BATISTA MILETTA",
@@ -1483,7 +1483,116 @@
    },
    "idMunicipio": 27,
    "municipio": "ANHUMAS",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2027-01-22T08:30:00",
+     "local": "TERMINAL RODOVIÁRIO",
+     "endereco": "RUA PADRE JOÃO KIVILUS, Nº 00 - CENTRO - Anhumas",
+     "cep": "19580000",
+     "online": false,
+     "link": null,
+     "pauta": "- Demandas da comunidade."
+    },
+    {
+     "data": "2027-02-19T08:30:00",
+     "local": "TERMINAL RODOVIÁRIO",
+     "endereco": "RUA PADRE JOÃO KIVILUS, Nº 00 - CENTRO - Anhumas",
+     "cep": "19580000",
+     "online": false,
+     "link": null,
+     "pauta": "- Demandas da comunidade."
+    },
+    {
+     "data": "2027-03-19T08:30:00",
+     "local": "TERMINAL RODOVIÁRIO",
+     "endereco": "RUA PADRE JOÃO KIVILUS, Nº 00 - CENTRO - Anhumas",
+     "cep": "19580000",
+     "online": false,
+     "link": null,
+     "pauta": "- Demandas da comunidade."
+    },
+    {
+     "data": "2027-04-16T08:30:00",
+     "local": "TERMINAL RODOVIÁRIO",
+     "endereco": "RUA PADRE JOÃO KIVILUS, Nº 00 - CENTRO - Anhumas",
+     "cep": "19580000",
+     "online": false,
+     "link": null,
+     "pauta": "- Demandas da comunidade."
+    },
+    {
+     "data": "2027-05-14T08:30:00",
+     "local": "TERMINAL RODOVIÁRIO",
+     "endereco": "RUA PADRE JOÃO KIVILUS, Nº 00 - CENTRO - Anhumas",
+     "cep": "19580000",
+     "online": false,
+     "link": null,
+     "pauta": "- Demandas da comunidade."
+    },
+    {
+     "data": "2027-06-18T08:30:00",
+     "local": "TERMINAL RODOVIÁRIO",
+     "endereco": "RUA PADRE JOÃO KIVILUS, Nº 00 - CENTRO - Anhumas",
+     "cep": "19580000",
+     "online": false,
+     "link": null,
+     "pauta": "- Demandas da comunidade."
+    },
+    {
+     "data": "2027-07-16T08:30:00",
+     "local": "TERMINAL RODOVIÁRIO",
+     "endereco": "RUA PADRE JOÃO KIVILUS, Nº 00 - CENTRO - Anhumas",
+     "cep": "19580000",
+     "online": false,
+     "link": null,
+     "pauta": "- Demandas da comunidade."
+    },
+    {
+     "data": "2027-08-20T08:30:00",
+     "local": "TERMINAL RODOVIÁRIO",
+     "endereco": "RUA PADRE JOÃO KIVILUS, Nº 00 - CENTRO - Anhumas",
+     "cep": "19580000",
+     "online": false,
+     "link": null,
+     "pauta": "- Demandas da comunidade."
+    },
+    {
+     "data": "2027-09-17T08:30:00",
+     "local": "TERMINAL RODOVIÁRIO",
+     "endereco": "RUA PADRE JOÃO KIVILUS, Nº 00 - CENTRO - Anhumas",
+     "cep": "19580000",
+     "online": false,
+     "link": null,
+     "pauta": "- Demandas da comunidade."
+    },
+    {
+     "data": "2027-10-15T08:30:00",
+     "local": "TERMINAL RODOVIÁRIO",
+     "endereco": "RUA PADRE JOÃO KIVILUS, Nº 00 - CENTRO - Anhumas",
+     "cep": "19580000",
+     "online": false,
+     "link": null,
+     "pauta": "- Demandas da comunidade."
+    },
+    {
+     "data": "2027-11-19T08:30:00",
+     "local": "TERMINAL RODOVIÁRIO",
+     "endereco": "RUA PADRE JOÃO KIVILUS, Nº 00 - CENTRO - Anhumas",
+     "cep": "19580000",
+     "online": false,
+     "link": null,
+     "pauta": "- Demandas da comunidade."
+    },
+    {
+     "data": "2027-12-10T08:30:00",
+     "local": "TERMINAL RODOVIÁRIO",
+     "endereco": "RUA PADRE JOÃO KIVILUS, Nº 00 - CENTRO - Anhumas",
+     "cep": "19580000",
+     "online": false,
+     "link": null,
+     "pauta": "- Demandas da comunidade."
+    }
+   ],
    "diretoria": [
     {
      "nome": "DALVA ALVES DE SOUZA",
@@ -1595,7 +1704,17 @@
    },
    "idMunicipio": 36,
    "municipio": "ARAPEÍ",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-15T10:00:00",
+     "local": "Auditorio Municipal Nair Candida de Souza",
+     "endereco": "Rua das Missões, Nº s/n - Centro - Arapeí",
+     "cep": "12870000",
+     "online": false,
+     "link": null,
+     "pauta": "Assuntos diversos."
+    }
+   ],
    "diretoria": [
     {
      "nome": "CAMILO LELLIS DOS REIS",
@@ -1699,13 +1818,112 @@
    "municipio": "ARARAS",
    "reunioes": [
     {
-     "data": "2026-12-03T19:00:00",
+     "data": "2027-01-07T19:00:00",
      "local": "Associação Comercial, Industrial e Agrícola",
      "endereco": "Rua Tiradentes, Nº 1316 - Centro - Araras",
      "cep": "13600-97",
      "online": false,
      "link": null,
-     "pauta": "Apresentação das Estatísticas da Polícia Civil, Policia Militar e Guarda Municipal. Discussão sobre os problemas de segurança da cidade."
+     "pauta": "Apresentação dos Dados Estatísticos da Policia Civil, Policia Militar e Guarda Municipal Discussão sobre os problemas de segurança da cidade Abertura da Palavra Livre"
+    },
+    {
+     "data": "2027-02-04T19:00:00",
+     "local": "Associação Comercial, Industrial e Agrícola",
+     "endereco": "Rua Tiradentes, Nº 1316 - Centro - Araras",
+     "cep": "13600-97",
+     "online": false,
+     "link": null,
+     "pauta": "Apresentação dos Dados Estatísticos da Policia Civil, Policia Militar e Guarda Municipal Abertura do Processo Seletivo para o Biênio de 2027 - 2029 Discussão sobre os problemas de segurança da cidade Abertura da Palavra Livre"
+    },
+    {
+     "data": "2027-03-04T19:00:00",
+     "local": "Associação Comercial, Industrial e Agrícola",
+     "endereco": "Rua Tiradentes, Nº 1316 - Centro - Araras",
+     "cep": "13600-97",
+     "online": false,
+     "link": null,
+     "pauta": "Apresentação dos Dados Estatísticos da Policia Civil, Policia Militar e Guarda Municipal Encerramento das Inscrições para o Processo Seletivo biênio 2027 - 2029 Discussão sobre os problemas de segurança da cidade Abertura da Palavra Livre"
+    },
+    {
+     "data": "2027-04-14T19:00:00",
+     "local": "Associação Comercial, Industrial e Agrícola",
+     "endereco": "Rua Tiradentes, Nº 1316 - Centro - Araras",
+     "cep": "13600-97",
+     "online": false,
+     "link": null,
+     "pauta": "Apresentação dos Dados Estatísticos da Policia Civil, Policia Militar e Guarda Municipal Reunião Unificada de Eleição para o Biênio de 2027 - 2029"
+    },
+    {
+     "data": "2027-05-06T19:00:00",
+     "local": "Associação Comercial, Industrial e Agrícola",
+     "endereco": "Rua Tiradentes, Nº 1316 - Centro - Araras",
+     "cep": "13600-97",
+     "online": false,
+     "link": null,
+     "pauta": "Apresentação dos Dados Estatísticos da Policia Civil, Policia Militar e Guarda Municipal Reunião ordinária de Posse Diretoria para o Biênio 2027-2029 Discussão sobre os problemas de segurança da cidade Abertura da Palavra Livre"
+    },
+    {
+     "data": "2027-06-03T19:00:00",
+     "local": "Associação Comercial, Industrial e Agrícola",
+     "endereco": "Rua Tiradentes, Nº 1316 - Centro - Araras",
+     "cep": "13600-97",
+     "online": false,
+     "link": null,
+     "pauta": "Apresentação dos Dados Estatísticos da Policia Civil, Policia Militar e Guarda Municipal Discussão sobre os problemas de segurança da cidade Abertura da Palavra Livre"
+    },
+    {
+     "data": "2027-07-06T19:00:00",
+     "local": "Associação Comercial, Industrial e Agrícola",
+     "endereco": "Rua Tiradentes, Nº 1316 - Centro - Araras",
+     "cep": "13600-97",
+     "online": false,
+     "link": null,
+     "pauta": "Apresentação dos Dados Estatísticos da Policia Civil, Policia Militar e Guarda Municipal Discussão sobre os problemas de segurança da cidade Abertura da Palavra Livre"
+    },
+    {
+     "data": "2027-08-05T19:00:00",
+     "local": "Associação Comercial, Industrial e Agrícola",
+     "endereco": "Rua Tiradentes, Nº 1316 - Centro - Araras",
+     "cep": "13600-97",
+     "online": false,
+     "link": null,
+     "pauta": "Apresentação dos Dados Estatísticos da Policia Civil, Policia Militar e Guarda Municipal Discussão sobre os problemas de segurança da cidade Abertura da Palavra Livre"
+    },
+    {
+     "data": "2027-09-09T19:00:00",
+     "local": "Associação Comercial, Industrial e Agrícola",
+     "endereco": "Rua Tiradentes, Nº 1316 - Centro - Araras",
+     "cep": "13600-97",
+     "online": false,
+     "link": null,
+     "pauta": "Apresentação dos Dados Estatísticos da Policia Civil, Policia Militar e Guarda Municipal Discussão sobre os problemas de segurança da cidade Abertura da Palavra Livre"
+    },
+    {
+     "data": "2027-10-05T19:00:00",
+     "local": "Associação Comercial, Industrial e Agrícola",
+     "endereco": "Rua Tiradentes, Nº 1316 - Centro - Araras",
+     "cep": "13600-97",
+     "online": false,
+     "link": null,
+     "pauta": "Apresentação dos Dados Estatísticos da Policia Civil, Policia Militar e Guarda Municipal Discussão sobre os problemas de segurança da cidade Abertura da Palavra Livre"
+    },
+    {
+     "data": "2027-11-04T19:00:00",
+     "local": "Associação Comercial, Industrial e Agrícola",
+     "endereco": "Rua Tiradentes, Nº 1316 - Centro - Araras",
+     "cep": "13600-97",
+     "online": false,
+     "link": null,
+     "pauta": "Apresentação dos Dados Estatísticos da Policia Civil, Policia Militar e Guarda Municipal Discussão sobre os problemas de segurança da cidade Abertura da Palavra Livre"
+    },
+    {
+     "data": "2027-12-07T19:00:00",
+     "local": "Associação Comercial, Industrial e Agrícola",
+     "endereco": "Rua Tiradentes, Nº 1316 - Centro - Araras",
+     "cep": "13600-97",
+     "online": false,
+     "link": null,
+     "pauta": "Apresentação dos Dados Estatísticos da Policia Civil, Policia Militar e Guarda Municipal Discussão sobre os problemas de segurança da cidade Abertura da Palavra Livre"
     }
    ],
    "diretoria": [
@@ -1790,14 +2008,14 @@
      "cargo": "Presidente"
     },
     {
-     "nome": "WAGNER CARLOS DE FIGUEIREDO",
-     "idCargo": 2,
-     "cargo": "Vice-Presidente"
+     "nome": "Luciane Regina Leme dos Santos",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
     },
     {
      "nome": "NILZE MARIA PIETSCHER DOBROWOLSKI",
-     "idCargo": 3,
-     "cargo": "Primeiro Secretário"
+     "idCargo": 4,
+     "cargo": "Segundo Secretário"
     },
     {
      "nome": "KELE CRISTINA FLORENTINO",
@@ -1889,7 +2107,26 @@
    },
    "idMunicipio": 43,
    "municipio": "ARIRANHA",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-14T17:30:00",
+     "local": "rua DR OLIVEIRA NEVES",
+     "endereco": "RUA DR OLIVEIRA NEVES, Nº 644 - CENTRO - Ariranha",
+     "cep": "15960000",
+     "online": false,
+     "link": null,
+     "pauta": null
+    },
+    {
+     "data": "2027-01-20T17:00:00",
+     "local": "rua DR OLIVEIRA NEVES",
+     "endereco": "RUA DR OLIVEIRA NEVES, Nº 644 - CENTRO - Ariranha",
+     "cep": "15960000",
+     "online": false,
+     "link": null,
+     "pauta": null
+    }
+   ],
    "diretoria": [
     {
      "nome": "INGRID AYUSSO NEVES TEIXEIRA DA SILVA",
@@ -1947,15 +2184,6 @@
    "municipio": "ARTUR NOGUEIRA",
    "reunioes": [
     {
-     "data": "2026-11-30T15:30:00",
-     "local": "ACEAN-Assoc. Comercial e Empres. Artur Nogueira",
-     "endereco": "Rua Duque de Caxias, Nº 2204 - Centro - Artur Nogueira",
-     "cep": "13960-00",
-     "online": false,
-     "link": null,
-     "pauta": "Demandas pertinentes ao CONSEG a serem definidas na reunião anterior."
-    },
-    {
      "data": "2026-12-18T15:30:00",
      "local": "ACEAN-Assoc. Comercial e Empres. Artur Nogueira",
      "endereco": "Rua Duque de Caxias, Nº 2204 - Centro - Artur Nogueira",
@@ -1970,11 +2198,6 @@
      "nome": "ELOI RIBEIRO",
      "idCargo": 1,
      "cargo": "Presidente"
-    },
-    {
-     "nome": "ADONAI HENRIQUE BRUM DA SILVA",
-     "idCargo": 2,
-     "cargo": "Vice-Presidente"
     },
     {
      "nome": "DIEGO ALBERTO FELÍCIO DA SILVA",
@@ -2207,17 +2430,7 @@
    },
    "idMunicipio": 48,
    "municipio": "ATIBAIA",
-   "reunioes": [
-    {
-     "data": "2026-12-09T19:00:00",
-     "local": "Secretaria de Educação de Atibaia",
-     "endereco": "Rua Bruno Sargiani, Nº 100 - Vila Rica - Atibaia",
-     "cep": "12940412",
-     "online": false,
-     "link": null,
-     "pauta": "Informações, demandas e sugestões"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "ADRIANA LAGE DOS SANTOS VIEIRA",
@@ -2390,17 +2603,7 @@
    },
    "idMunicipio": 65,
    "municipio": "BARUERI",
-   "reunioes": [
-    {
-     "data": "2026-12-02T18:00:00",
-     "local": "BASE DE SEGURANÇA AREA - CENTRO EMPRESARIAL ALPHA",
-     "endereco": "Alameda Surubiju, Nº 1861 - Alphaville Centro Industrial e Empresarial/Alphaville. - Barueri",
-     "cep": "06455040",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "GISLANE GANDRA LIMA",
@@ -2456,17 +2659,7 @@
    },
    "idMunicipio": 65,
    "municipio": "BARUERI",
-   "reunioes": [
-    {
-     "data": "2026-11-30T19:30:00",
-     "local": "Estrada Dr. Yojiro Takaoka 4601- Distrito Itaqui",
-     "endereco": "Estrada Doutor Yojiro Takaoka, Nº 4601 - Aldeia da Serra - Barueri",
-     "cep": "06423150",
-     "online": false,
-     "link": null,
-     "pauta": "Assuntos inerentes a segurança do Bairro."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "VALDIR ANTONIO SANT'ANNA",
@@ -2685,17 +2878,7 @@
    },
    "idMunicipio": 74,
    "municipio": "BIRIGUI",
-   "reunioes": [
-    {
-     "data": "2026-12-09T08:00:00",
-     "local": "Sala de Instruções da Guarda Municipal",
-     "endereco": "AAv. Nove de Julho,1613 - Jardim Stábile, Nº 1613 - Jardim Stábile - Birigui",
-     "cep": "16200767",
-     "online": false,
-     "link": null,
-     "pauta": "Encerramento das atividades de 2026"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "ARNALDO VIEIRA NEVES",
@@ -2753,13 +2936,13 @@
    "municipio": "BOA ESPERANÇA DO SUL",
    "reunioes": [
     {
-     "data": "2026-12-08T19:00:00",
+     "data": "2027-01-19T19:00:00",
      "local": "Câmara Municipal de Boa Esperança do Sul",
      "endereco": "Rua General Osório, Nº 299 - Centro - Boa Esperança do Sul",
      "cep": "14930011",
      "online": false,
      "link": null,
-     "pauta": "Controle de Operações e Videomonitoramento Municipal Patrulha Rural de Boa Esperança do Sul (segurança rural)"
+     "pauta": "Controle de Operações e Videomonitoramento Prevenção e Combate a Incêndios"
     }
    ],
    "diretoria": [
@@ -2931,9 +3114,9 @@
    "municipio": "BOM JESUS DOS PERDÕES",
    "reunioes": [
     {
-     "data": "2026-11-30T18:00:00",
-     "local": "CÂMARA MUNICIPAL",
-     "endereco": "RUA NOSSA SENHORA DA CONSOLAÇÃO, Nº 295 - CENTRO - Bom Jesus dos Perdões",
+     "data": "2026-12-15T18:00:00",
+     "local": "CAMARA MUNICIPAL",
+     "endereco": "RUA NOSSA SENHORA DA CONSOLAÇÃO , Nº 295 - CENTRO - Bom Jesus dos Perdões",
      "cep": "12955000",
      "online": false,
      "link": null,
@@ -2995,17 +3178,7 @@
    },
    "idMunicipio": 83,
    "municipio": "BORACÉIA",
-   "reunioes": [
-    {
-     "data": "2026-11-30T19:30:00",
-     "local": "Residêncial",
-     "endereco": "Rua Virgínia Teresa Penido, Nº 110 - Jardim Paraíso - Boracéia",
-     "cep": "17273082",
-     "online": false,
-     "link": null,
-     "pauta": "Segurança Municipal"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "DJALMA LEITE DA SILVA",
@@ -3185,10 +3358,10 @@
    "municipio": "BRAGANÇA PAULISTA",
    "reunioes": [
     {
-     "data": "2026-11-30T19:00:00",
-     "local": "COI",
-     "endereco": "Avenida Francisco Samuel Lucchesi Filho, Nº 42 - Jardim Doutor Júlio de Mesquita Filho - Bragança Paulista",
-     "cep": "12910610",
+     "data": "2026-12-16T19:00:00",
+     "local": "",
+     "endereco": "NÃO INFORMADO, Nº S/N - -",
+     "cep": "",
      "online": false,
      "link": null,
      "pauta": "REUNIÃO ORDINÁRIA"
@@ -3249,17 +3422,7 @@
    },
    "idMunicipio": 90,
    "municipio": "BRODOWSKI",
-   "reunioes": [
-    {
-     "data": "2026-12-03T19:30:00",
-     "local": "",
-     "endereco": "NÃO INFORMADO, Nº S/N - -",
-     "cep": "",
-     "online": false,
-     "link": null,
-     "pauta": "Reunião encerramento anual, será realizada bairro Miranda, aguardando local."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "FLAVIO HENRIQUE MORAVEIS",
@@ -3315,7 +3478,17 @@
    },
    "idMunicipio": 91,
    "municipio": "BROTAS",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-17T19:00:00",
+     "local": "Salão Igreja Patrimônio",
+     "endereco": "Avenida Pedro Sgorlon, Nº s/n - São Sebastião da Serra - Brotas",
+     "cep": "17390000",
+     "online": false,
+     "link": null,
+     "pauta": "1 - Um breve relato sobre os Oficios da Zona Rural; 2- Segurança 3 - Perturbação do Socego 4 - Violencia Domestica e vizinhança solidaria"
+    }
+   ],
    "diretoria": [
     {
      "nome": "DELMA CELI GIMENEZ",
@@ -3371,7 +3544,17 @@
    },
    "idMunicipio": 94,
    "municipio": "BURITIZAL",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-16T16:00:00",
+     "local": "Centro de Lazer da Terceira Idade",
+     "endereco": "Rua: Joaquim Martins , Nº 422 - CENTRO - Buritizal",
+     "cep": "14570000",
+     "online": false,
+     "link": null,
+     "pauta": "- Leitura da Ata anterior. - Balanço da segurança PM. - Balanço da segurança PC. - Pendências."
+    }
+   ],
    "diretoria": [
     {
      "nome": "LUIZ ALBERTO DE FARIA",
@@ -3558,6 +3741,118 @@
     },
     {
      "nome": "SIDNEI PEREIRA BARBOSA JUNIOR",
+     "idCargo": 6,
+     "cargo": "Diretor Social"
+    }
+   ],
+   "presidenteFoto": null
+  },
+  {
+   "id": 750,
+   "nome": "CAFELÂNDIA",
+   "sigla": "CAF",
+   "codigoRIC": "I04LDPM4413CAF0750",
+   "situacao": 0,
+   "regiao": "I",
+   "email": "cafelandia@conseg.sp.gov.br",
+   "presidente": "JOVELINA PEREIRA DE MELO",
+   "eleicao": "2025-08-20",
+   "homologacao": "2025-08-20",
+   "oficio": "476/DIRCONSEG-SSP/25",
+   "policiaCivil": {
+    "idDelegacia": 60301,
+    "delegacia": "DEL.POL.CAFELÂNDIA",
+    "seccional": "DEL.SEC.LINS",
+    "departamento": "DEINTER 4 - BAURU"
+   },
+   "policiaMilitar": {
+    "idCompanhia": 604441000,
+    "companhia": "1.CIA PM",
+    "batalhao": "44.BPM/I",
+    "comando": "CPI-4"
+   },
+   "idMunicipio": 100,
+   "municipio": "CAFELÂNDIA",
+   "reunioes": [],
+   "diretoria": [
+    {
+     "nome": "JOVELINA PEREIRA DE MELO",
+     "idCargo": 1,
+     "cargo": "Presidente"
+    },
+    {
+     "nome": "FABIO KAORU YAMASHITA",
+     "idCargo": 2,
+     "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "ROSANA BRULL GONÇALVES",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
+    },
+    {
+     "nome": "FABIO FUTIKAWA",
+     "idCargo": 4,
+     "cargo": "Segundo Secretário"
+    },
+    {
+     "nome": "RICARDO HIDEKI YKEDA",
+     "idCargo": 6,
+     "cargo": "Diretor Social"
+    }
+   ],
+   "presidenteFoto": null
+  },
+  {
+   "id": 872,
+   "nome": "CAIUÁ",
+   "sigla": "CAI",
+   "codigoRIC": "I08PDPM4221CAI0872",
+   "situacao": 0,
+   "regiao": "I",
+   "email": "caiua@conseg.sp.gov.br",
+   "presidente": "MIRIAM ROSA DOS SANTOS AMARAL",
+   "eleicao": null,
+   "homologacao": "2024-12-03",
+   "oficio": "Ofício -283/2024",
+   "policiaCivil": {
+    "idDelegacia": 90301,
+    "delegacia": "DEL.POL.CAIUÁ",
+    "seccional": "DEL.SEC.PRESIDENTE VENCESLAU",
+    "departamento": "DEINTER 8 - PRESIDENTE PRUDENTE"
+   },
+   "policiaMilitar": {
+    "idCompanhia": 608422000,
+    "companhia": "2.CIA PM",
+    "batalhao": "42.BPM/I",
+    "comando": "CPI-8"
+   },
+   "idMunicipio": 103,
+   "municipio": "CAIUÁ",
+   "reunioes": [],
+   "diretoria": [
+    {
+     "nome": "MIRIAM ROSA DOS SANTOS AMARAL",
+     "idCargo": 1,
+     "cargo": "Presidente"
+    },
+    {
+     "nome": "SEBASTIANA DA SILVA TELLES",
+     "idCargo": 2,
+     "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "Maryanne Ferreira Novaes Roncolato",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
+    },
+    {
+     "nome": "MARIA ELIZABERE ALVES MENEZES BARRETO",
+     "idCargo": 4,
+     "cargo": "Segundo Secretário"
+    },
+    {
+     "nome": "VERA LUCIA DOS SANTOS",
      "idCargo": 6,
      "cargo": "Diretor Social"
     }
@@ -3875,7 +4170,17 @@
    },
    "idMunicipio": 109,
    "municipio": "CAMPINAS",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-15T19:00:00",
+     "local": "Res. Zurich - Swiss Park",
+     "endereco": "Rua Bernardo Funcia Diez, Nº 34 - Swiss Park - Campinas",
+     "cep": "13049346",
+     "online": false,
+     "link": null,
+     "pauta": "Reunião Ordinária - Presencial em 15/12/2026 - as 19:00 horas. Diretoria - Gestão 2025-2027 Informes da Diretoria Aprovação Ofício TCO - (Termo Circunstanciado de Ocorrência). Apresentação PM, PC, GM e Poder Publico. Parceria - Projetos e Programas. Palestra - Bicicletas elétricas, Equipamentos autopropelidos e Ciclomotores. EMDEC - Coordenador Cleber Adriano. Confraternização."
+    }
+   ],
    "diretoria": [
     {
      "nome": "FRANCISCO AUGUSTO DE SOUZA",
@@ -3997,7 +4302,35 @@
    },
    "idMunicipio": 109,
    "municipio": "CAMPINAS",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2027-02-03T19:30:00",
+     "local": "Comunidade/Igreja N. Sra Fatima",
+     "endereco": "Rua Manaus, Nº 22 - Vila Perseu Leite de Barros - Campinas",
+     "cep": "13060377",
+     "online": false,
+     "link": "https://www.google.com/maps/place/Comunidade+Nossa+Senhora+de+F%C3%A1tima/@-22.9329328,-47.1162235,18z/data=!4m6!3m5!1s0x94c8c84139ef26ef:0x9821472c3b48a756!8m2!3d-22.9316952!4d-47.1137903!16s%2Fg%2F1tjxgrzf?entry=ttu&g_ep=EgoyMDI2MDYyMS4wIKXMDSoASAFQAw%3D%3D",
+     "pauta": "Tópicos: I – A Importância do Conseg e do Programa Vizinhança Solidária na Segurança Pública II – Orientações e informações sobre as eleições da nova gestão biênio 2027/2029 (votação na reunião ordinária de 14/04) III – Apresentação dos Índices de Criminalidade e Atuação da Segurança Pública na Região IV - Núcleo Vizinhança Solidária, Demandas e Assuntos Gerais"
+    },
+    {
+     "data": "2027-03-03T19:30:00",
+     "local": "UNIVERSIDADE",
+     "endereco": "Rua Emília Stefanelli Ceregatti, Nº 160 - Jardim Morumbi - Campinas",
+     "cep": "13052100",
+     "online": false,
+     "link": "https://www.google.com/maps/place/R.+Em%C3%ADlia+Stefanelli+Ceregatti,+160+-+Jardim+Morumbi,+Campinas+-+SP,+13052-100/@-22.9589142,-47.1180233,18.2z/data=!4m6!3m5!1s0x94c8c9c7c0a3d3c3:0xe7b55663adfe091f!8m2!3d-22.9588289!4d-47.1181448!16s%2Fg%2F11b8vcj7sw?entry=ttu&g_ep=EgoyMDI1MDkxNy4wIKXMDSoASAFQAw%3D%3D",
+     "pauta": "Tópicos: I – A Importância do Conseg e do Programa Vizinhança Solidária na Segurança Pública II – Orientações e informações sobre as eleições da nova gestão biênio 2027/2029 (votação na reunião ordinária de 14/04) III – Apresentação dos Índices de Criminalidade e Atuação da Segurança Pública na Região IV - Núcleo Vizinhança Solidária, Demandas e Assuntos Gerais"
+    },
+    {
+     "data": "2027-04-14T19:30:00",
+     "local": "ASSOCIAÇÃO DE MORADORES",
+     "endereco": "Rua Mogi Mirim, Nº 1080 - Jardim Novo Campos Elíseos - Campinas",
+     "cep": "13050543",
+     "online": false,
+     "link": "https://www.google.com/maps/place/R.+Mogi+Mirim,+1080+-+Jardim+Novo+Campos+Eliseos,+Campinas+-+SP,+13050-543/@-22.9427386,-47.1028098,17z/data=!3m1!4b1!4m6!3m5!1s0x94c8c9ab30b5a79b:0xecbe5ed446fd043b!8m2!3d-22.9427436!4d-47.1002349!16s%2Fg%2F11f24ww02_?entry=ttu&g_ep=EgoyMDI1MDExNS4wIKXMDSoASAFQAw%3D%3D",
+     "pauta": "Tópicos: I – A Importância do Conseg e do Programa Vizinhança Solidária na Segurança Pública II – Divulgação e posse dos eleitos da nova gestão biênio 2027/2029 (votação na reunião ordinária de 14/04) III – Apresentação dos Índices de Criminalidade e Atuação da Segurança Pública na Região IV - Núcleo Vizinhança Solidária, Demandas e Assuntos Gerais"
+    }
+   ],
    "diretoria": [
     {
      "nome": "FRANCISCO ANTONIO TENORIO FIREMAN",
@@ -4016,6 +4349,72 @@
     }
    ],
    "presidenteFoto": null
+  },
+  {
+   "id": 886,
+   "nome": "CAMPINAS - OURO VERDE",
+   "sigla": "COV",
+   "codigoRIC": "I02C9DP4710COV0886",
+   "situacao": 0,
+   "regiao": "I",
+   "email": "campinasouroverde@conseg.sp.gov.br",
+   "presidente": "KARINA DOS SANTOS SILVA",
+   "eleicao": null,
+   "homologacao": null,
+   "oficio": "",
+   "policiaCivil": {
+    "idDelegacia": 70327,
+    "delegacia": "09º D.P. CAMPINAS",
+    "seccional": "DEL.SEC.2º CAMPINAS",
+    "departamento": "DEINTER 2 - CAMPINAS"
+   },
+   "policiaMilitar": {
+    "idCompanhia": 602471000,
+    "companhia": "1.CIA PM",
+    "batalhao": "47.BPM/I",
+    "comando": "CPI-2"
+   },
+   "idMunicipio": 109,
+   "municipio": "CAMPINAS",
+   "reunioes": [
+    {
+     "data": "2026-12-15T19:30:00",
+     "local": "Igreja Nazareno",
+     "endereco": "Avenida Arymana, Nº 852 - Parque Dom Pedro II - Campinas",
+     "cep": "13056440",
+     "online": false,
+     "link": null,
+     "pauta": null
+    }
+   ],
+   "diretoria": [
+    {
+     "nome": "KARINA DOS SANTOS SILVA",
+     "idCargo": 1,
+     "cargo": "Presidente"
+    },
+    {
+     "nome": "ALEXANDRE DE MELLO SHIBUKAWA",
+     "idCargo": 2,
+     "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "ALEXANDRE RODRIGO DA SILVA",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
+    },
+    {
+     "nome": "MIRIAM BEN M´BAREK SPERANCIN",
+     "idCargo": 4,
+     "cargo": "Segundo Secretário"
+    },
+    {
+     "nome": "ARTUR MANZONI FILHO",
+     "idCargo": 6,
+     "cargo": "Diretor Social"
+    }
+   ],
+   "presidenteFoto": "presidentes/886.jpg"
   },
   {
    "id": 890,
@@ -4099,17 +4498,7 @@
    },
    "idMunicipio": 109,
    "municipio": "CAMPINAS",
-   "reunioes": [
-    {
-     "data": "2026-12-09T19:30:00",
-     "local": "",
-     "endereco": "NÃO INFORMADO, Nº S/N - -",
-     "cep": "",
-     "online": false,
-     "link": null,
-     "pauta": "1. Composição e Apresentação da Mesa Diretora e Membros Natos; 2. Segurança Pública na região do CONSEG Campinas Sul; 3. Programa Vizinhança Solidária; 4. Encerramento."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "ISABELLA ALMEIDA GUAL",
@@ -4155,17 +4544,7 @@
    },
    "idMunicipio": 109,
    "municipio": "CAMPINAS",
-   "reunioes": [
-    {
-     "data": "2026-12-07T19:00:00",
-     "local": "Salão da Paroquia Nossa Senhora de Fatima",
-     "endereco": "Rua Dona Elidia Anna de Campos, Nº 210 - Taquaral - Campinas",
-     "cep": "13076617",
-     "online": false,
-     "link": "https://www.google.com/maps/place/R.+Dona+El%C3%ADdia+Ana+de+Campos,+210+-+Jardim+Dom+Bosco,+Campinas+-+SP,+13076-617/@-22.8805065,-47.0522595,3a,75y,177.2h,90t/data=!3m6!1e1!3m4!1s_3JtDLdpMOymn7oCKVit-w!2e0!7i16384!8i8192!4m5!3m4!1s0x94c8c5fb9f76da93:0xbf15990030890ded!8m2!3d-22.8807278!4d-47.0522697",
-     "pauta": "1.Execução do Hino Nacional Brasileiro; 2.Saudação s Bandeira Brasileira; 3.Aprovação da Ata de Reunião do mês Novembro/2026; 5.Apresentação dos índices de criminalidade da Região do Taquaral; 6.Núcleos de Vizinhança Solidária e 7.Assuntos Gerais."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "MARCOS ALVES FERREIRA",
@@ -4221,17 +4600,7 @@
    },
    "idMunicipio": 109,
    "municipio": "CAMPINAS",
-   "reunioes": [
-    {
-     "data": "2026-12-09T19:00:00",
-     "local": "Sede da 2º Cia do 35º Batalhão",
-     "endereco": "Avenida Guarani, Nº 1190 - Jardim Guarani - Campinas",
-     "cep": "13100211",
-     "online": false,
-     "link": null,
-     "pauta": "Abertura da Reunião e Composição da Mesa; Apresentação dos indicadores e atividades das Polícias Militar e Civil; Divulgação das estatísticas da Guarda Municipal de Campinas (GMC); Status das demandas coletivas recebidas pelo CONSEG; Palavra aberta aos tutores ou subtutores presentes sobre as demandas de Segurança Pública de seus respectivos Núcleos PVS; Palavra aberta à Comunidade e participantes da reunião."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "ROGERS FUSSI AVEIRO",
@@ -4255,6 +4624,62 @@
     },
     {
      "nome": "JOÃO CARLOS PONTIN",
+     "idCargo": 6,
+     "cargo": "Diretor Social"
+    }
+   ],
+   "presidenteFoto": null
+  },
+  {
+   "id": 954,
+   "nome": "CAMPO LIMPO PAULISTA",
+   "sigla": "CLP",
+   "codigoRIC": "I02JDPM4933CLP0954",
+   "situacao": 0,
+   "regiao": "I",
+   "email": "campolimpopaulista@conseg.sp.gov.br",
+   "presidente": "DIEGO DOS SANTOS PAREDES",
+   "eleicao": null,
+   "homologacao": "2021-11-12",
+   "oficio": "976/2021 - CH 079/2021",
+   "policiaCivil": {
+    "idDelegacia": 70402,
+    "delegacia": "DEL.POL.CAMPO LIMPO PAULISTA",
+    "seccional": "DEL.SEC.JUNDIAI",
+    "departamento": "DEINTER 2 - CAMPINAS"
+   },
+   "policiaMilitar": {
+    "idCompanhia": 602493000,
+    "companhia": "3.CIA PM",
+    "batalhao": "49.BPM/I",
+    "comando": "CPI-2"
+   },
+   "idMunicipio": 110,
+   "municipio": "CAMPO LIMPO PAULISTA",
+   "reunioes": [],
+   "diretoria": [
+    {
+     "nome": "DIEGO DOS SANTOS PAREDES",
+     "idCargo": 1,
+     "cargo": "Presidente"
+    },
+    {
+     "nome": "ANDRÉ HENRIQUE PAULINO",
+     "idCargo": 2,
+     "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "ALTAIR ASSUNA ZALORENZI",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
+    },
+    {
+     "nome": "GRACE ANE JUSTINO",
+     "idCargo": 4,
+     "cargo": "Segundo Secretário"
+    },
+    {
+     "nome": "ALEX PRATA",
      "idCargo": 6,
      "cargo": "Diretor Social"
     }
@@ -4344,15 +4769,6 @@
    "idMunicipio": 120,
    "municipio": "CAPIVARI",
    "reunioes": [
-    {
-     "data": "2026-12-03T19:15:00",
-     "local": "ACIC Associação Comercial e Industrial de Capivari",
-     "endereco": "Rua Barão do Rio Branco, Nº 953 - Bairro Pão de Açúcar - Capivari",
-     "cep": "13360000",
-     "online": false,
-     "link": null,
-     "pauta": null
-    },
     {
      "data": "2027-01-07T19:15:00",
      "local": "ACIC Associação Comercial e Industrial de Capivari",
@@ -4458,6 +4874,72 @@
    "presidenteFoto": null
   },
   {
+   "id": 901,
+   "nome": "CARAPICUIBA - CENTRO",
+   "sigla": "CAC",
+   "codigoRIC": "M08C1DP3320CAC0901",
+   "situacao": 0,
+   "regiao": "M",
+   "email": "carapicuibacentro@conseg.sp.gov.br",
+   "presidente": "NEUMARA FERNANDES LIMA BRITO",
+   "eleicao": null,
+   "homologacao": "2024-10-21",
+   "oficio": "222/2024 REATIVAÇÃO",
+   "policiaCivil": {
+    "idDelegacia": 30427,
+    "delegacia": "01º D.P. CARAPICUIBA",
+    "seccional": "DEL.SEC.CARAPICUIBA",
+    "departamento": "DEMACRO"
+   },
+   "policiaMilitar": {
+    "idCompanhia": 408332000,
+    "companhia": "2.CIA PM",
+    "batalhao": "33.BPM/M",
+    "comando": "CPA/M-8"
+   },
+   "idMunicipio": 122,
+   "municipio": "CARAPICUÍBA",
+   "reunioes": [
+    {
+     "data": "2026-12-17T18:30:00",
+     "local": "Escola Estadual Cidade Ariston Estela Azevedo IV",
+     "endereco": "Rua Queluz, Nº S/N - Cidade Ariston Estela Azevedo - Carapicuíba",
+     "cep": "06390370",
+     "online": false,
+     "link": null,
+     "pauta": "Segurança Publica no Ambiente Escolar e no entorno da Unidade de Ensino ."
+    }
+   ],
+   "diretoria": [
+    {
+     "nome": "NEUMARA FERNANDES LIMA BRITO",
+     "idCargo": 1,
+     "cargo": "Presidente"
+    },
+    {
+     "nome": "VITOR PEREIRA BRITO",
+     "idCargo": 2,
+     "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "MARIA JOELMA SOARES DA SILVA",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
+    },
+    {
+     "nome": "SOLANGE DINIZ",
+     "idCargo": 4,
+     "cargo": "Segundo Secretário"
+    },
+    {
+     "nome": "WALLACE ALVES DE ABREU",
+     "idCargo": 6,
+     "cargo": "Diretor Social"
+    }
+   ],
+   "presidenteFoto": null
+  },
+  {
    "id": 797,
    "nome": "CARAPICUIBA - VILA DIRCE / ALTA CARAPICUIBA",
    "sigla": "CVD",
@@ -4544,7 +5026,17 @@
    },
    "idMunicipio": 124,
    "municipio": "CASA BRANCA",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-14T15:00:00",
+     "local": "Camara Municipal de Casa Branca",
+     "endereco": "rua Barão de Casa Branca, Nº 220 - centro - Casa Branca",
+     "cep": "13700000",
+     "online": false,
+     "link": null,
+     "pauta": null
+    }
+   ],
    "diretoria": [
     {
      "nome": "LUCAS RAFAEL PESSINI",
@@ -4600,7 +5092,17 @@
    },
    "idMunicipio": 126,
    "municipio": "CASTILHO",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-14T19:00:00",
+     "local": "Escola Municipal Dr. Youssef Neif Kassab",
+     "endereco": "Rua José Leandro de Souza, Nº 719 - centro - Castilho",
+     "cep": "16920000",
+     "online": false,
+     "link": "https://www.google.com/maps/place/EMEF+Dr+Youssef+Neif+Kassab/@-20.8668577,-51.4900401,17z/data=!3m1!4b1!4m6!3m5!1s0x9490b7c1b7326aed:0xbc424fbf5d48544f!8m2!3d-20.8668577!4d-51.4900401!16s%2Fg%2F11fct33bhk?entry=ttu&g_ep=EgoyMDI1MDIxMi4wIKXMDSoASAFQAw%3D%3D",
+     "pauta": "Avaliação das atividades de 2026 e Proposta para 2027"
+    }
+   ],
    "diretoria": [
     {
      "nome": "ROSANGELA MARIA SILVA",
@@ -4887,15 +5389,6 @@
    "municipio": "CONCHAS",
    "reunioes": [
     {
-     "data": "2026-12-10T18:00:00",
-     "local": "OAB",
-     "endereco": "Rua Goiás, Nº 494 - Centro - Conchas",
-     "cep": "18570043",
-     "online": false,
-     "link": null,
-     "pauta": null
-    },
-    {
      "data": "2027-08-13T18:00:00",
      "local": "OAB",
      "endereco": "Rua Goiás, Nº 494 - Centro - Conchas",
@@ -5016,17 +5509,7 @@
    },
    "idMunicipio": 144,
    "municipio": "COSMÓPOLIS",
-   "reunioes": [
-    {
-     "data": "2026-12-07T19:30:00",
-     "local": "Câmara Municipal de Cosmópolis",
-     "endereco": "Rua Presidente Getúlio Vargas, Nº 500 - Centro - Cosmópolis",
-     "cep": "13150-00",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "ITALO WILSON MARQUES",
@@ -5077,17 +5560,7 @@
    },
    "idMunicipio": 146,
    "municipio": "COTIA",
-   "reunioes": [
-    {
-     "data": "2026-12-08T19:00:00",
-     "local": "Salâo da Igreja N.Sra. do Monte Serrate",
-     "endereco": "Rua Senador Feijó, Nº 12 - Centro - Cotia",
-     "cep": "06700075",
-     "online": false,
-     "link": "https://www.google.com/maps/place/Par%C3%B3quia+Nossa+Senhora+do+Monte+Serrate/@-23.6037821,-47.2189093,11z/data=!4m10!1m2!2m1!1sPar%C3%B3quia+Nossa+Senhora+do+Monte+Serrate!3m6!1s0x94cf07650f056b09:0x1e620800756e0667!8m2!3d-23.6037821!4d-46.9305182!15sCihQYXLDs3F1aWEgTm9zc2EgU2VuaG9yYSBkbyBNb250ZSBTZXJyYXRlkgEPY2F0aG9saWNfY2h1cmNo4AEA!16s%2Fg%2F1thvtvbf?entry=ttu",
-     "pauta": "- Ocorrências do mês - Assuntos diversos"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "IRACEMA CRISTINA MARCONDES B. DE CAMARGO FOWLER",
@@ -5143,17 +5616,7 @@
    },
    "idMunicipio": 146,
    "municipio": "COTIA",
-   "reunioes": [
-    {
-     "data": "2026-12-10T18:30:00",
-     "local": "auditorio SENAI Cotia Ricardo Lerner",
-     "endereco": "Rua Direita, Nº 955 - Vila Santo Antônio - Cotia",
-     "cep": "06708280",
-     "online": false,
-     "link": null,
-     "pauta": "1.palavra da presidente, dos membros natos e autoridades institucionais presentes 2. confraternização"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "MARIA GORETI DA SILVA CAMARANO",
@@ -5881,17 +6344,7 @@
    },
    "idMunicipio": 160,
    "municipio": "DOURADO",
-   "reunioes": [
-    {
-     "data": "2026-12-08T19:00:00",
-     "local": "Sindicato Rural Patronal de Dourado",
-     "endereco": "Rua Demetrio Calfat, Nº 661 - Centro - Dourado",
-     "cep": "13590000",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "LUIZ CESAR CAXA",
@@ -6003,17 +6456,7 @@
    },
    "idMunicipio": 162,
    "municipio": "DUARTINA",
-   "reunioes": [
-    {
-     "data": "2026-12-07T19:00:00",
-     "local": "CAMARA MUNICIPAL",
-     "endereco": "HENRIQUE HORTELÃ, Nº 137 - CENTRO - Duartina",
-     "cep": "17470-00",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "Ligia Maria Bertinotti da Costa Ramos",
@@ -6069,7 +6512,17 @@
    },
    "idMunicipio": 163,
    "municipio": "DUMONT",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-15T19:00:00",
+     "local": "Camara Municipal de Dumont",
+     "endereco": "Rua Santos Dumont , Nº 172 - Centro - Dumont",
+     "cep": "14120-00",
+     "online": false,
+     "link": null,
+     "pauta": "\"Festiva\" - Finalização do ano 2026"
+    }
+   ],
    "diretoria": [
     {
      "nome": "HOMERO DE OLIVEIRA ELIAS",
@@ -6176,17 +6629,7 @@
    },
    "idMunicipio": 169,
    "municipio": "EMBU",
-   "reunioes": [
-    {
-     "data": "2026-12-08T19:00:00",
-     "local": "ACISE- Associação Comercial Industrial e Serviços",
-     "endereco": "Alameda Fernando Batista Medina, Nº 69 - Centro - Embu",
-     "cep": "        ",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "MARCELO SOARES DOS SANTOS",
@@ -6212,47 +6655,6 @@
      "nome": "ALESSANDRA DE CÁSSIA RODRIGUES GRANDEZA",
      "idCargo": 6,
      "cargo": "Diretor Social"
-    }
-   ],
-   "presidenteFoto": null
-  },
-  {
-   "id": 1267,
-   "nome": "EMBU-GUAÇU",
-   "sigla": "EMG",
-   "codigoRIC": "M08TDPM2520EMG1267",
-   "situacao": 0,
-   "regiao": "M",
-   "email": "embuguacu@conseg.sp.gov.br",
-   "presidente": "PAULA ALEXANDRE FERNANDES",
-   "eleicao": null,
-   "homologacao": "2025-04-16",
-   "oficio": "045/CECONSEG-SSP/25",
-   "policiaCivil": {
-    "idDelegacia": 30405,
-    "delegacia": "DEL.POL.EMBU-GUAÇU",
-    "seccional": "DEL.SEC.TABOÃO DA SERRA",
-    "departamento": "DEMACRO"
-   },
-   "policiaMilitar": {
-    "idCompanhia": 408252000,
-    "companhia": "2.CIA PM",
-    "batalhao": "25.BPM/M",
-    "comando": "CPA/M-8"
-   },
-   "idMunicipio": 170,
-   "municipio": "EMBU-GUAÇU",
-   "reunioes": [],
-   "diretoria": [
-    {
-     "nome": "PAULA ALEXANDRE FERNANDES",
-     "idCargo": 1,
-     "cargo": "Presidente"
-    },
-    {
-     "nome": "ADRIANA ALMEIDA FONSECA",
-     "idCargo": 3,
-     "cargo": "Primeiro Secretário"
     }
    ],
    "presidenteFoto": null
@@ -6341,13 +6743,112 @@
    "municipio": "ESPÍRITO SANTO DO PINHAL",
    "reunioes": [
     {
-     "data": "2026-12-01T19:00:00",
+     "data": "2027-01-05T18:30:00",
      "local": "Camara Municipal",
      "endereco": "Rua Capitão João Batista Mendes, Nº 176 - Centro - Espírito Santo do Pinhal",
      "cep": "13990000",
      "online": false,
      "link": null,
-     "pauta": "reunião solene 2026"
+     "pauta": "DEMANDAS DA COMUNIDADE"
+    },
+    {
+     "data": "2027-02-02T18:30:00",
+     "local": "Camara Municipal",
+     "endereco": "Rua Capitão João Batista Mendes, Nº 176 - Centro - Espírito Santo do Pinhal",
+     "cep": "13990000",
+     "online": false,
+     "link": null,
+     "pauta": "DEMANDAS DA COMUNIDADE"
+    },
+    {
+     "data": "2027-03-02T18:30:00",
+     "local": "Camara Municipal",
+     "endereco": "Rua Capitão João Batista Mendes, Nº 176 - Centro - Espírito Santo do Pinhal",
+     "cep": "13990000",
+     "online": false,
+     "link": null,
+     "pauta": "DEMANDAS DA COMUNIDADE"
+    },
+    {
+     "data": "2027-04-14T18:30:00",
+     "local": "Camara Municipal",
+     "endereco": "Rua Capitão João Batista Mendes, Nº 176 - Centro - Espírito Santo do Pinhal",
+     "cep": "13990000",
+     "online": false,
+     "link": null,
+     "pauta": "ELEICAO E DEMANDAS DA COMUNIDADE"
+    },
+    {
+     "data": "2027-05-04T18:30:00",
+     "local": "",
+     "endereco": "NÃO INFORMADO, Nº S/N - -",
+     "cep": "",
+     "online": false,
+     "link": null,
+     "pauta": "ANIVERSARIO 42 ANOS CONSEG E DEMANDAS DA COMUNIDADE POSSE NOVA DIRETORIA"
+    },
+    {
+     "data": "2027-06-01T18:30:00",
+     "local": "Camara Municipal",
+     "endereco": "Rua Capitão João Batista Mendes, Nº 176 - Centro - Espírito Santo do Pinhal",
+     "cep": "13990000",
+     "online": false,
+     "link": null,
+     "pauta": "DEMANDAS DA COMUNIDADE"
+    },
+    {
+     "data": "2027-07-06T18:30:00",
+     "local": "Camara Municipal",
+     "endereco": "Rua Capitão João Batista Mendes, Nº 176 - Centro - Espírito Santo do Pinhal",
+     "cep": "13990000",
+     "online": false,
+     "link": null,
+     "pauta": "DEMANDA DA COMUNIDADE"
+    },
+    {
+     "data": "2027-08-03T18:30:00",
+     "local": "Camara Municipal",
+     "endereco": "Rua Capitão João Batista Mendes, Nº 176 - Centro - Espírito Santo do Pinhal",
+     "cep": "13990000",
+     "online": false,
+     "link": null,
+     "pauta": "DEMANDA DA COMUNIDADE"
+    },
+    {
+     "data": "2027-09-08T18:30:00",
+     "local": "Camara Municipal",
+     "endereco": "Rua Capitão João Batista Mendes, Nº 176 - Centro - Espírito Santo do Pinhal",
+     "cep": "13990000",
+     "online": false,
+     "link": null,
+     "pauta": "DEMANDA DA COMUNIDADE"
+    },
+    {
+     "data": "2027-10-05T18:30:00",
+     "local": "Camara Municipal",
+     "endereco": "Rua Capitão João Batista Mendes, Nº 176 - Centro - Espírito Santo do Pinhal",
+     "cep": "13990000",
+     "online": false,
+     "link": null,
+     "pauta": "DEMANDA DA COMUNIDADE"
+    },
+    {
+     "data": "2027-11-03T18:30:00",
+     "local": "Camara Municipal",
+     "endereco": "Rua Capitão João Batista Mendes, Nº 176 - Centro - Espírito Santo do Pinhal",
+     "cep": "13990000",
+     "online": false,
+     "link": null,
+     "pauta": "DEMANDA DA COMUNIDADE"
+    },
+    {
+     "data": "2027-12-07T19:00:00",
+     "local": "Camara Municipal",
+     "endereco": "Rua Capitão João Batista Mendes, Nº 176 - Centro - Espírito Santo do Pinhal",
+     "cep": "13990000",
+     "online": false,
+     "link": null,
+     "pauta": "REUNIAO SOLENE 2027"
     }
    ],
    "diretoria": [
@@ -6620,17 +7121,7 @@
    },
    "idMunicipio": 185,
    "municipio": "FLOREAL",
-   "reunioes": [
-    {
-     "data": "2026-12-01T10:00:00",
-     "local": "RUA PROCÓPIO DAVIDOFF",
-     "endereco": "Rua Procópio Davidoff, Nº 188 - Centro - Floreal",
-     "cep": "15320011",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "FLÁVIA MARIA BELATI GERALDO",
@@ -6846,6 +7337,15 @@
    "municipio": "GAVIÃO PEIXOTO",
    "reunioes": [
     {
+     "data": "2026-12-15T14:00:00",
+     "local": "Prefeitura Municipal de Gavião Peixoto",
+     "endereco": "Alameda Estevo, Nº 681 - Centro - Gavião Peixoto",
+     "cep": "14813000",
+     "online": false,
+     "link": null,
+     "pauta": "Reunião Ordinária"
+    },
+    {
      "data": "2027-10-19T14:00:00",
      "local": "Prefeitura Municipal de Gavião Peixoto",
      "endereco": "Alameda Estevo, Nº 681 - Centro - Gavião Peixoto",
@@ -6912,6 +7412,15 @@
    "municipio": "GUAPIARA",
    "reunioes": [
     {
+     "data": "2026-12-17T15:00:00",
+     "local": "Escola Estadual Therezunha Saccomano Passaro",
+     "endereco": "Rua São José, Nº 550 - Centro - Guapiara",
+     "cep": "18310027",
+     "online": false,
+     "link": null,
+     "pauta": "# Festividade Final de ano Natal e Réveillon; # Transito Motoqueiros; # Não de Esmola; # Palavara Livre"
+    },
+    {
      "data": "2028-03-22T19:00:00",
      "local": "Centro Comunitáro João Ribeiro Gato",
      "endereco": "Rua Itapeva, Nº 09 - CDHU Padre José Pássaro - Guapiara",
@@ -6946,62 +7455,6 @@
    "presidenteFoto": null
   },
   {
-   "id": 195,
-   "nome": "GUAPIAÇU",
-   "sigla": "GUA",
-   "codigoRIC": "I05SDPM5225GUA0195",
-   "situacao": 0,
-   "regiao": "I",
-   "email": "guapiacu@conseg.sp.gov.br",
-   "presidente": "MATHEUS KRUGER",
-   "eleicao": "2025-04-16",
-   "homologacao": "2025-08-18",
-   "oficio": "ELEIÇÃO: Nº 471/DIRCONSEG-SSP/25",
-   "policiaCivil": {
-    "idDelegacia": 110407,
-    "delegacia": "DEL.POL.GUAPIACU",
-    "seccional": "DEL.SEC.S.JOSE DO RIO PRETO",
-    "departamento": "DEINTER 5 - SAO JOSE DO RIO PRETO"
-   },
-   "policiaMilitar": {
-    "idCompanhia": 605522000,
-    "companhia": "2.CIA PM",
-    "batalhao": "52.BPM/I",
-    "comando": "CPI-5"
-   },
-   "idMunicipio": 202,
-   "municipio": "GUAPIAÇU",
-   "reunioes": [],
-   "diretoria": [
-    {
-     "nome": "MATHEUS KRUGER",
-     "idCargo": 1,
-     "cargo": "Presidente"
-    },
-    {
-     "nome": "MARISE FLÔRES DE JESUS LUSVARGHI",
-     "idCargo": 2,
-     "cargo": "Vice-Presidente"
-    },
-    {
-     "nome": "IVAN AUGUSTO BERTACO FAIM",
-     "idCargo": 3,
-     "cargo": "Primeiro Secretário"
-    },
-    {
-     "nome": "CLERIR DOS SANTOS RUIZ",
-     "idCargo": 4,
-     "cargo": "Segundo Secretário"
-    },
-    {
-     "nome": "EDSON LUIZ DESTASSI",
-     "idCargo": 6,
-     "cargo": "Diretor Social"
-    }
-   ],
-   "presidenteFoto": null
-  },
-  {
    "id": 210,
    "nome": "GUARATINGUETÁ",
    "sigla": "GUA",
@@ -7027,7 +7480,17 @@
    },
    "idMunicipio": 211,
    "municipio": "GUARATINGUETÁ",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-15T17:00:00",
+     "local": "2ª Cia do 23º BPM-I - Guaratinguetá",
+     "endereco": "Rua Américo Martins Machado, Nº 32 - Jardim Padroeira - Guaratinguetá",
+     "cep": "12504230",
+     "online": false,
+     "link": null,
+     "pauta": "Tratativa para próxima eleição do CONSEG"
+    }
+   ],
    "diretoria": [
     {
      "nome": "LELIS FRANCKLIN RIBEIRO",
@@ -7083,7 +7546,17 @@
    },
    "idMunicipio": 212,
    "municipio": "GUAREÍ",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-17T07:30:00",
+     "local": "Base GCM",
+     "endereco": "Rua Antônio de Oliveira Silva, Nº 20 - Centro - Guareí",
+     "cep": "18250005",
+     "online": true,
+     "link": null,
+     "pauta": "assuntos de relevancia a segurança da população de guarei"
+    }
+   ],
    "diretoria": [
     {
      "nome": "FABIO APARECIDO DE BARROS",
@@ -7101,7 +7574,7 @@
      "cargo": "Primeiro Secretário"
     },
     {
-     "nome": "PATRIQUE ANTÔNIO BARROS",
+     "nome": "Antonio Carlos Maximo",
      "idCargo": 4,
      "cargo": "Segundo Secretário"
     },
@@ -7307,17 +7780,7 @@
    },
    "idMunicipio": 215,
    "municipio": "GUARULHOS",
-   "reunioes": [
-    {
-     "data": "2026-12-09T19:30:00",
-     "local": "ASSOCIAÇÃO DOS CABOS E SOLDADOS",
-     "endereco": "Rua Morro Agudo, Nº 54 - Jardim Bom Clima - Guarulhos",
-     "cep": "07196290",
-     "online": false,
-     "link": null,
-     "pauta": "Reunião do Fechamento do ano, devolutiva do mês de novembro, agradecimento à comunidade e aos membros natos. Em razão do feriado do dia 08/12, a reunião foi transferida para o dia 09/12/2026."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "RICARDO AQUINO CASTRO SANCHEZ",
@@ -7373,17 +7836,7 @@
    },
    "idMunicipio": 215,
    "municipio": "GUARULHOS",
-   "reunioes": [
-    {
-     "data": "2026-12-02T19:00:00",
-     "local": "Centro Municipal de Educação - Adamastor",
-     "endereco": "Avenida Monteiro Lobato, Nº 734 - Macedo - Guarulhos",
-     "cep": "07112000",
-     "online": false,
-     "link": "https://www.google.com/maps/place/Centro+Municipal+de+Educação+-+CME+Adamastor/@-23.4695074,-46.520333,18z/data=!4m7!3m6!1s0x94cef5559dd1c675:0xe357636ecfa7ad06!4b1!8m2!3d-23.4694582!4d-46.519244!16s%2Fg%2F11h40zn18q?entry=ttu",
-     "pauta": "Receber Demandas de Segurança - Receber demandas de Zeladoria - Dar dicas de Segurança, como Fazer sempre B.O., criar e ou unir-se ao PVS de sua rua, precaver-se contra golpes, crimes, roubos e furtos de modo geral - Esclarecer alguns FakeNews que surgiram e relatar os fatos reais à população"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "CARLOS ALBERTO DE ANDRADE FRANCO BUENO",
@@ -7579,17 +8032,7 @@
    },
    "idMunicipio": 215,
    "municipio": "GUARULHOS",
-   "reunioes": [
-    {
-     "data": "2026-12-08T19:30:00",
-     "local": "Estrada do Sacramento, 634",
-     "endereco": "Estrada do Sacramento, Nº 634 - Cidade Tupinambá - Guarulhos",
-     "cep": "07263000",
-     "online": false,
-     "link": null,
-     "pauta": "pauta livre"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "FERNANDO DE ALMEIDA",
@@ -7645,17 +8088,7 @@
    },
    "idMunicipio": 215,
    "municipio": "GUARULHOS",
-   "reunioes": [
-    {
-     "data": "2026-12-02T19:00:00",
-     "local": "",
-     "endereco": "NÃO INFORMADO, Nº S/N - -",
-     "cep": "",
-     "online": false,
-     "link": null,
-     "pauta": "reuniao de confraternização entre os membros do conselho e membros natos"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "LUIS CARLOS CANTAGESSI DE SOUZA",
@@ -7713,13 +8146,13 @@
    "municipio": "GUARULHOS",
    "reunioes": [
     {
-     "data": "2026-12-01T19:30:00",
+     "data": "2027-02-02T19:30:00",
      "local": "COLEGIO ADVENTISTA",
      "endereco": "Rua Vicente Melro, Nº 1072 - Jardim Vila Galvão - Guarulhos",
      "cep": "07056110",
      "online": false,
      "link": null,
-     "pauta": "SEGURANÇA PUBLICA"
+     "pauta": "s SEGURANÇA PUBLICA"
     },
     {
      "data": "2027-03-02T19:30:00",
@@ -7804,17 +8237,7 @@
    },
    "idMunicipio": 216,
    "municipio": "GUATAPARÁ",
-   "reunioes": [
-    {
-     "data": "2026-12-10T13:00:00",
-     "local": "Casa Alceu Verjas",
-     "endereco": "Avenida dos Jacarandás, Nº 14 - Centro - Guatapará",
-     "cep": "14115021",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "VERA LÚCIA CÂNDIDO DA SILVA SANTOS",
@@ -7870,7 +8293,17 @@
    },
    "idMunicipio": 219,
    "municipio": "HOLAMBRA",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-16T18:00:00",
+     "local": "Aceh Holambra",
+     "endereco": "Rua Rota dos Imigrantes, Nº 485 - Centro - Holambra",
+     "cep": "13825067",
+     "online": false,
+     "link": "https://goo.gl/maps/3sAuPu6zYjkSMisS7",
+     "pauta": "Assuntos de interesse do Conseg"
+    }
+   ],
    "diretoria": [
     {
      "nome": "MARCOS VITOR ROMANINI PINTO",
@@ -7984,13 +8417,13 @@
    "municipio": "IBATÉ",
    "reunioes": [
     {
-     "data": "2026-12-01T13:00:00",
-     "local": "Escola Estadual Edésio Castanho",
-     "endereco": "Avenida São João, Nº 1209 - Centro - Ibaté",
+     "data": "2027-01-28T19:00:00",
+     "local": "AUDITÓRIO DA PREFEITURA MUNICIPAL (PAÇO MUNICIPAL)",
+     "endereco": "Avenida São João, Nº 1771 - Centro - Ibaté",
      "cep": "14815019",
      "online": false,
-     "link": "https://www.google.com/maps/place/E.E+Ed%C3%A9sio+Castanho/@-21.9541582,-48.0004367,621m/data=!3m2!1e3!4b1!4m6!3m5!1s0x94b8651dca9c86ab:0x6f62e88b4c900e97!8m2!3d-21.9541582!4d-47.9978618!16s%2Fg%2F11kbd6pm8z?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D",
-     "pauta": "Palestra na Escola Estadual Edésio Castanho,com o Mebro nato Delegado Dr José Victor, e Diretoria do Conseg"
+     "link": null,
+     "pauta": "Reunião para Organização dos trabalhos para 2027"
     }
    ],
    "diretoria": [
@@ -8104,17 +8537,7 @@
    },
    "idMunicipio": 228,
    "municipio": "IBIÚNA",
-   "reunioes": [
-    {
-     "data": "2026-12-03T10:00:00",
-     "local": "OAB DE IBIUNA",
-     "endereco": "RUA SERGIO ALVES LEITE, Nº 70 - SÃO LUCAS - Ibiúna",
-     "cep": "18150000",
-     "online": false,
-     "link": null,
-     "pauta": "segurança pública"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "MARCELO ZAMBARDINO",
@@ -8505,17 +8928,7 @@
    },
    "idMunicipio": 244,
    "municipio": "IPEÚNA",
-   "reunioes": [
-    {
-     "data": "2026-12-02T09:00:00",
-     "local": "Plenario da câmara municipal",
-     "endereco": "rua 1, Nº 275 - centro - Ipeúna",
-     "cep": "13537000",
-     "online": false,
-     "link": null,
-     "pauta": "Andamento da Lei do Silêncio Muralha Paulista Plus Code"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "ADRIANA ZANATTA GARCIA",
@@ -8573,13 +8986,13 @@
    "municipio": "IPIGUÁ",
    "reunioes": [
     {
-     "data": "2026-12-09T10:00:00",
+     "data": "2026-12-16T10:00:00",
      "local": "Câmara Municipal de Ipiguá",
      "endereco": "Rua do Comércio , Nº 530 - Centro - Ipiguá",
      "cep": "15108000",
-     "online": false,
+     "online": true,
      "link": null,
-     "pauta": "A serem definidas"
+     "pauta": null
     }
    ],
    "diretoria": [
@@ -8709,11 +9122,6 @@
      "nome": "JOÃO BRITO TEIXEIRA",
      "idCargo": 2,
      "cargo": "Vice-Presidente"
-    },
-    {
-     "nome": "VIVIAN CARLA DUTRA",
-     "idCargo": 3,
-     "cargo": "Primeiro Secretário"
     },
     {
      "nome": "CRISTIANE GARCIA SIDONI",
@@ -8885,7 +9293,17 @@
    },
    "idMunicipio": 255,
    "municipio": "ITANHAÉM",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-18T19:00:00",
+     "local": "ACAI - Associação Comercial de Itanhaém",
+     "endereco": "Avenida Presidente Vargas, Nº 757 - Centro - Itanhaém",
+     "cep": "11740048",
+     "online": false,
+     "link": null,
+     "pauta": "Operação Verão / Confraternização"
+    }
+   ],
    "diretoria": [
     {
      "nome": "MARIA DA CONCEIÇÃO BARROS",
@@ -9085,17 +9503,7 @@
    },
    "idMunicipio": 261,
    "municipio": "ITAPIRA",
-   "reunioes": [
-    {
-     "data": "2026-11-30T18:30:00",
-     "local": "ACEI Associação Comenrcial e Empresarial Itapira",
-     "endereco": "Rua Comandador João Cintra, Nº 323 - centro - Itapira",
-     "cep": "13970160",
-     "online": false,
-     "link": null,
-     "pauta": "Assuntos diversos referente a segurança Pública no Município e também durante os festejos Natalino."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "JOSÉ BERNARDES",
@@ -9207,7 +9615,17 @@
    },
    "idMunicipio": 267,
    "municipio": "ITAQUAQUECETUBA",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-14T11:00:00",
+     "local": "35 BPMM",
+     "endereco": "Rua Salesópolis, Nº 643 - Vila Bartira - Itaquaquecetuba",
+     "cep": "08577470",
+     "online": false,
+     "link": null,
+     "pauta": "Assuntos relacionados à segurança pública acompanhados pelo CONSEG durante o ano de 2026; eleições dos membros da diretoria do CONSEG para o ano de 2027; e encerramento das atividades do Conselho referentes ao ano de 2026."
+    }
+   ],
    "diretoria": [
     {
      "nome": "CLAUDIA CRISTINA DE OLIVEIRA CANA FERREIRA",
@@ -9393,17 +9811,7 @@
    },
    "idMunicipio": 277,
    "municipio": "ITUVERAVA",
-   "reunioes": [
-    {
-     "data": "2026-11-30T19:30:00",
-     "local": "OAB de Ituverava",
-     "endereco": "R. Cap. Procópio Martins de Oliveira, Nº 152 - Jardim Cristina - Ituverava",
-     "cep": "14500000",
-     "online": false,
-     "link": "https://www.google.com/maps/place/OAB+de+Ituverava+-+70%C2%AA+Subse%C3%A7%C3%A3o+OAB-SP/@-20.337769,-47.7962218,17z/data=!4m15!1m8!3m7!1s0x94ba5d181eccbd99:0x24a7ab88f62c1cde!2sR.+Cap.+Proc%C3%B3pio+Martins+de+Oliveira,+152+-+Jardim+Cristina,+Ituverava+-+SP,+14500-000!3b1!8m2!3d-20.337774!4d-47.7936469!16s%2Fg%2F11g9ym7znc!3m5!1s0x94ba5d181e607a05:0x4d2c94a0d708502d!8m2!3d-20.3379266!4d-47.7936171!16s%2Fg%2F11b81s96l0?authuser=0&entry=ttu",
-     "pauta": "Tratar sobre segurança pública nos bairros do município."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "VALTECIR MOURA CAMILO",
@@ -9525,17 +9933,7 @@
    },
    "idMunicipio": 280,
    "municipio": "JACAREÍ",
-   "reunioes": [
-    {
-     "data": "2026-12-10T18:30:00",
-     "local": "R. Faria Lima, 241 - Jd. Santa Maria -",
-     "endereco": "Avenida Faria Lima, Nº 241 - Jardim Santa Maria - Jacareí",
-     "cep": "12328070",
-     "online": false,
-     "link": "https://www.google.com/maps/place/R.+Faria+Lima+-+Jacare%C3%AD,+SP/@-23.2938454,-45.9662942,17z/data=!4m6!3m5!1s0x94cdcb4380c0ddbb:0xf6e955fc9a210274!8m2!3d-23.2937063!4d-45.9663114!16s%2Fg%2F1ymwbhvxn?entry=ttu&g_ep=EgoyMDI2MDUyNy4wIKXMDSoASAFQAw%3D%3D",
-     "pauta": "1) Abertura a comunidade; 2) Informe das Forças de Segurança; 3) Apresentação de projetos sociais; 4) Espaço aberto para demandas e reclamações dos bairros; 5) Encaminhamentos e encerramento. Contamos com a sua presença!"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "ROBSON ANTÔNIO BISPO",
@@ -9568,7 +9966,7 @@
    "situacao": 0,
    "regiao": "I",
    "email": "jacareio@conseg.sp.gov.br",
-   "presidente": "BRUNO DOS REIS BRUNI",
+   "presidente": "HELIO TOSHIO ITO",
    "eleicao": "2025-04-16",
    "homologacao": "2025-07-31",
    "oficio": "Nº 423/CECONSEG-SSP/25",
@@ -9589,14 +9987,9 @@
    "reunioes": [],
    "diretoria": [
     {
-     "nome": "BRUNO DOS REIS BRUNI",
+     "nome": "HELIO TOSHIO ITO",
      "idCargo": 1,
      "cargo": "Presidente"
-    },
-    {
-     "nome": "HELIO TOSHIO ITO",
-     "idCargo": 2,
-     "cargo": "Vice-Presidente"
     },
     {
      "nome": "ELIANE DE JESUS BICUDO",
@@ -9805,7 +10198,17 @@
    },
    "idMunicipio": 288,
    "municipio": "JARINU",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-17T18:00:00",
+     "local": "Casa de uma colaboradora nome SHEILA MARTINS",
+     "endereco": "Rua Eliseu Tadeu de Godoi, Nº 10 - Vila Primavera - Jarinu",
+     "cep": "13241206",
+     "online": false,
+     "link": null,
+     "pauta": "Confraternização, homenagem, PVS orientações, apresentação de novo método dos assuntos junto a PM, para atrair maior participação de todos nas reuniões."
+    }
+   ],
    "diretoria": [
     {
      "nome": "RENATO MENDES DOS SANTOS",
@@ -9968,7 +10371,17 @@
    },
    "idMunicipio": 292,
    "municipio": "JOÃO RAMALHO",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-22T17:00:00",
+     "local": "DELEGACIA DE POLICIA CIVIL",
+     "endereco": "R. JOSE MARIA MATHIAS, Nº 200 - CENTRO - João Ramalho",
+     "cep": "19680000",
+     "online": false,
+     "link": null,
+     "pauta": "ASSUNTOS VOLTADOS À SEGURANÇA PÚBLICA DO MUNICÍPIO"
+    }
+   ],
    "diretoria": [
     {
      "nome": "ADILSON BARBOSA DA SILVA",
@@ -10080,17 +10493,7 @@
    },
    "idMunicipio": 296,
    "municipio": "JUNDIAÍ",
-   "reunioes": [
-    {
-     "data": "2026-12-09T10:00:00",
-     "local": "CDL-Câmara de Dirigentes Lojistas de Jundiaí",
-     "endereco": "R. Senador Fonseca, Nº 651 - Centro - Jundiaí",
-     "cep": "13201-01",
-     "online": false,
-     "link": null,
-     "pauta": "1 ) Abertura da reunião com a fala da diretoria do conseg Barão de Jundiahy 2 ) Assuntos tratados Policia Militar ( PM ) de interesse da comunidade 3 ) Assuntos tratados pela Policia Civil 4 ) Assuntos tratados Guarda Municipal ( GM ) , de interesse da comunidade 5 ) Assuntos tratados pela prefeitura de Jundiai e autoridades presentes 6 ) Palavra livre dos presentes nesta reunião"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "LUIZ PEDRO BOURSCHEIDT",
@@ -10202,17 +10605,7 @@
    },
    "idMunicipio": 296,
    "municipio": "JUNDIAÍ",
-   "reunioes": [
-    {
-     "data": "2026-12-10T10:00:00",
-     "local": "Associação de Moradores do Jardim Danúbio",
-     "endereco": "Rua Wenceslau Brás, Nº 215 - Jardim Danúbio - Jundiaí",
-     "cep": "13215093",
-     "online": false,
-     "link": null,
-     "pauta": "Crimes contra a vida/patrimonio e assuntos de interesse público"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "ANDRÉA BONAMIGO DOS SANTOS",
@@ -10504,6 +10897,72 @@
    "presidenteFoto": null
   },
   {
+   "id": 108,
+   "nome": "LORENA",
+   "sigla": "LOR",
+   "codigoRIC": "I01GDPM2310LOR0108",
+   "situacao": 0,
+   "regiao": "I",
+   "email": "lorena@conseg.sp.gov.br",
+   "presidente": "RICARDO MEDRADO DE AGUIAR",
+   "eleicao": "2019-08-19",
+   "homologacao": null,
+   "oficio": "CC186/17",
+   "policiaCivil": {
+    "idDelegacia": 130204,
+    "delegacia": "DEL.POL.LORENA",
+    "seccional": "DEL.SEC.GUARATINGUETA",
+    "departamento": "DEINTER 1 - SAO JOSE DOS CAMPOS"
+   },
+   "policiaMilitar": {
+    "idCompanhia": 601231000,
+    "companhia": "1.CIA PM",
+    "batalhao": "23.BPM/I",
+    "comando": "CPI-1"
+   },
+   "idMunicipio": 309,
+   "municipio": "LORENA",
+   "reunioes": [
+    {
+     "data": "2026-12-16T19:00:00",
+     "local": "CAAPEL - Lorena/SP",
+     "endereco": "Rua Expedicionário Genésio Valentim Correa, Nº 748 - Cruz - Lorena",
+     "cep": "12606420",
+     "online": false,
+     "link": "https://www.google.com/maps/place/R.+Expedicion%C3%A1rio+Gen%C3%A9sio+Valentim+Corr%C3%AAa,+748+-+Cruz,+Lorena+-+SP,+12606-420/@-22.7450462,-45.1125652,17z/data=!3m1!4b1!4m6!3m5!1s0x94ccc92a2dffbd21:0x3e44a25d366069d3!8m2!3d-22.7450512!4d-45.1099903!16s%2Fg%2F11v0_4kgqx?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
+     "pauta": "Reunião inaugural destinada à reabertura oficial e retomada das atividades do Conselho Comunitário de Segurança (CONSEG) de Lorena/SP, com a apresentação dos membros natos e dos integrantes da diretoria/conselho à comunidade, bem como tratativas sobre o planejamento e a atuação do Conselho para o ano de 2027."
+    }
+   ],
+   "diretoria": [
+    {
+     "nome": "RICARDO MEDRADO DE AGUIAR",
+     "idCargo": 1,
+     "cargo": "Presidente"
+    },
+    {
+     "nome": "LAERTE MAURO BEZERRA DE REZENDE",
+     "idCargo": 2,
+     "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "LUIS GUILHERME BISTON",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
+    },
+    {
+     "nome": "LIVIA MARIA TOBIAS",
+     "idCargo": 4,
+     "cargo": "Segundo Secretário"
+    },
+    {
+     "nome": "LUCIANO CLAYTON MARTON",
+     "idCargo": 6,
+     "cargo": "Diretor Social"
+    }
+   ],
+   "presidenteFoto": null
+  },
+  {
    "id": 109,
    "nome": "LOURDES",
    "sigla": "LOU",
@@ -10531,13 +10990,13 @@
    "municipio": "LOURDES",
    "reunioes": [
     {
-     "data": "2026-12-01T09:00:00",
+     "data": "2027-01-04T10:00:00",
      "local": "João Fagundes de Sousa",
      "endereco": "Rua João Fagundes de Sousa, Nº 139 - centro - Lourdes",
      "cep": "15285000",
      "online": false,
      "link": null,
-     "pauta": null
+     "pauta": "Assuntos Gerais"
     }
    ],
    "diretoria": [
@@ -10707,7 +11166,17 @@
    },
    "idMunicipio": 322,
    "municipio": "MAIRINQUE",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-17T16:00:00",
+     "local": "Igreja - Salão da Santa Catarina de Alexandria",
+     "endereco": "Estrada Governador Mário Covas ( rua da Servidão), Nº 4230 - Dona Catarina - Mairinque",
+     "cep": "18121870",
+     "online": false,
+     "link": null,
+     "pauta": "Demandas da Reunião anterior; Ações para inibir Perturbação do Sossego; Ações educativas para prevenção do consumo de bebida alcoólica; Ações preventivas de infrações de trânsito; Educação nas escolas com programas PROERD, Ombro Amigo e outros, Infrações de Trânsito; Sinalização na Rodovia Mario Covas e outras Demandas trazidas pela comunidade."
+    }
+   ],
    "diretoria": [
     {
      "nome": "DISNEY MEDEIROS RAPOSO",
@@ -10855,6 +11324,62 @@
    "presidenteFoto": null
   },
   {
+   "id": 135,
+   "nome": "MARACAÍ",
+   "sigla": "MAR",
+   "codigoRIC": "I08ADPM3223MAR0135",
+   "situacao": 0,
+   "regiao": "I",
+   "email": "maracai@conseg.sp.gov.br",
+   "presidente": "THIAGO VACELI MARTINS",
+   "eleicao": null,
+   "homologacao": "2025-06-26",
+   "oficio": "359/2025",
+   "policiaCivil": {
+    "idDelegacia": 80112,
+    "delegacia": "DEL.POL.MARACAI",
+    "seccional": "DEL.SEC.ASSIS",
+    "departamento": "DEINTER 8 - PRESIDENTE PRUDENTE"
+   },
+   "policiaMilitar": {
+    "idCompanhia": 604322000,
+    "companhia": "2.CIA PM",
+    "batalhao": "32.BPM/I",
+    "comando": "CPI-8"
+   },
+   "idMunicipio": 326,
+   "municipio": "MARACAÍ",
+   "reunioes": [],
+   "diretoria": [
+    {
+     "nome": "THIAGO VACELI MARTINS",
+     "idCargo": 1,
+     "cargo": "Presidente"
+    },
+    {
+     "nome": "UELITON JÚNIOR DA SILVA",
+     "idCargo": 2,
+     "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "LEONARDO HENRIQUE DOS SANTOS BATISTA",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
+    },
+    {
+     "nome": "RAUL PAES DE QUEVEDO",
+     "idCargo": 4,
+     "cargo": "Segundo Secretário"
+    },
+    {
+     "nome": "ELIANE DE CARLI CARDOSO",
+     "idCargo": 6,
+     "cargo": "Diretor Social"
+    }
+   ],
+   "presidenteFoto": null
+  },
+  {
    "id": 159,
    "nome": "MATÃO",
    "sigla": "MAT",
@@ -10936,7 +11461,17 @@
    },
    "idMunicipio": 333,
    "municipio": "MAUÁ",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-17T19:00:00",
+     "local": "Rua Almirante Barroso, nº 30 na Vila Bocaina-Mauá",
+     "endereco": "Rua Almirante Barroso, Nº 30 - Vila Bocaina - Mauá",
+     "cep": "09310030",
+     "online": false,
+     "link": "https://www.google.com/search?q=Rua+Almirante+Barroso%2C+n%C2%BA+30+na+Vila+Bocaina-Mau%C3%A1&oq=Rua+Almirante+Barroso%2C+n%C2%BA+30+na+Vila+Bocaina-Mau%C3%A1&aqs=chrome..69i57j33i22i29i30.2135j0j7&sourceid=chrome&ie=UTF-8",
+     "pauta": "Saudação Inicial. Apresentação da mesa. Avaliação do Ano de 2026. Palavra livre. Conclusão. Agradecimentos"
+    }
+   ],
    "diretoria": [
     {
      "nome": "PAULO CESAR SOUZA DOS SANTOS",
@@ -11000,7 +11535,7 @@
      "cargo": "Vice-Presidente"
     },
     {
-     "nome": "MARIA ERISVANDA OLIVEIRA FERNANDES",
+     "nome": "ANA PAULA DE OLIVEIRA LOPES",
      "idCargo": 3,
      "cargo": "Primeiro Secretário"
     },
@@ -11155,7 +11690,17 @@
    },
    "idMunicipio": 338,
    "municipio": "MINEIROS DO TIETÊ",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-17T15:00:00",
+     "local": "PREFEITURA MUNICIPAL",
+     "endereco": "Avenida Frederico Ozanam, Nº 255 - Centro - Mineiros do Tietê",
+     "cep": "17320017",
+     "online": false,
+     "link": null,
+     "pauta": null
+    }
+   ],
    "diretoria": [
     {
      "nome": "ELIZEU ADÃO",
@@ -11171,6 +11716,62 @@
      "nome": "Janaina Oliveira Nunes Gabriel",
      "idCargo": 3,
      "cargo": "Primeiro Secretário"
+    }
+   ],
+   "presidenteFoto": null
+  },
+  {
+   "id": 173,
+   "nome": "MIRANTE DO PARANAPANEMA",
+   "sigla": "MDP",
+   "codigoRIC": "I08PDPM4231MDP0173",
+   "situacao": 0,
+   "regiao": "I",
+   "email": "mirantedoparanapanema@conseg.sp.gov.br",
+   "presidente": "DELMIRO SEVERINO COELHO",
+   "eleicao": "2025-04-16",
+   "homologacao": "2022-07-12",
+   "oficio": "CC037/2022",
+   "policiaCivil": {
+    "idDelegacia": 90303,
+    "delegacia": "DEL.POL.MIRANTE PARANAPANEMA",
+    "seccional": "DEL.SEC.PRESIDENTE VENCESLAU",
+    "departamento": "DEINTER 8 - PRESIDENTE PRUDENTE"
+   },
+   "policiaMilitar": {
+    "idCompanhia": 608423000,
+    "companhia": "3.CIA PM",
+    "batalhao": "42.BPM/I",
+    "comando": "CPI-8"
+   },
+   "idMunicipio": 342,
+   "municipio": "MIRANTE DO PARANAPANEMA",
+   "reunioes": [],
+   "diretoria": [
+    {
+     "nome": "DELMIRO SEVERINO COELHO",
+     "idCargo": 1,
+     "cargo": "Presidente"
+    },
+    {
+     "nome": "VALDIR APARECIDO GONÇALVES",
+     "idCargo": 2,
+     "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "JACONIAS TAVARES DOS SANTOS",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
+    },
+    {
+     "nome": "JOSÉ GILMAR PADOIN",
+     "idCargo": 4,
+     "cargo": "Segundo Secretário"
+    },
+    {
+     "nome": "FRANCISCO INACIO DE SANTANA",
+     "idCargo": 6,
+     "cargo": "Diretor Social"
     }
    ],
    "presidenteFoto": null
@@ -11310,13 +11911,13 @@
    "municipio": "MOGI DAS CRUZES",
    "reunioes": [
     {
-     "data": "2026-11-30T19:00:00",
-     "local": "Sincomércio",
-     "endereco": "Rua coronel Souza Franco , Nº 74 - centro - Mogi das Cruzes",
+     "data": "2026-12-21T19:00:00",
+     "local": "SINCOMÉRCIO",
+     "endereco": "RUA CORONEL SOUZA FRANCO, Nº 74 - centro - Mogi das Cruzes",
      "cep": "        ",
      "online": false,
      "link": null,
-     "pauta": "Programação da Segurança para as Festas de Natal e Ano Novo"
+     "pauta": "Divulgação dos horários das Rondas e Policiamento central"
     }
    ],
    "diretoria": [
@@ -11406,15 +12007,6 @@
    "idMunicipio": 347,
    "municipio": "MOGI GUAÇU",
    "reunioes": [
-    {
-     "data": "2026-12-10T19:30:00",
-     "local": "Camara Municipal de Mogi Guaçu",
-     "endereco": "Rua José Colombo, Nº 235 - Morro do Ouro - Mogi Guaçu",
-     "cep": "13840-06",
-     "online": false,
-     "link": null,
-     "pauta": null
-    },
     {
      "data": "2027-01-28T19:30:00",
      "local": "Camara Municipal de Mogi Guaçu",
@@ -11790,7 +12382,17 @@
    },
    "idMunicipio": 355,
    "municipio": "MONTE AZUL PAULISTA",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-17T15:30:00",
+     "local": "CÂMARA MUNICIPAL \"PALÁCIO 8 DE MARÇO\"",
+     "endereco": "RUA CORONEL JOÃO MANOEL, Nº 90 - CENTRO - Monte Azul Paulista",
+     "cep": "14730-00",
+     "online": false,
+     "link": null,
+     "pauta": null
+    }
+   ],
    "diretoria": [
     {
      "nome": "CLAUDOVIR FRAGOSO SOLDADO",
@@ -11953,17 +12555,7 @@
    },
    "idMunicipio": 359,
    "municipio": "MORRO AGUDO",
-   "reunioes": [
-    {
-     "data": "2026-11-30T18:15:00",
-     "local": "Sindicato Rural de Morro Agudo",
-     "endereco": "Rua Gaspar Machado da Silveira , Nº 54 - Centro - Morro Agudo",
-     "cep": "14640109",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "CARLOS THEODORO MARQUES",
@@ -12019,17 +12611,7 @@
    },
    "idMunicipio": 360,
    "municipio": "MORUNGABA",
-   "reunioes": [
-    {
-     "data": "2026-12-09T10:00:00",
-     "local": "SALA DE REUNIÕES DO FORMENTO",
-     "endereco": "Avenida José Frare, Nº 60 - Centro - Morungaba",
-     "cep": "13260001",
-     "online": false,
-     "link": null,
-     "pauta": "Orientações gerais aos bairros sobre a segurança para período de Natal e Ano Novo."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "FERNANO B. RODRIGUES",
@@ -12080,17 +12662,7 @@
    },
    "idMunicipio": 361,
    "municipio": "MOTUCA",
-   "reunioes": [
-    {
-     "data": "2026-12-02T19:00:00",
-     "local": "Sede do 1º Gp/PM",
-     "endereco": "Rua Adolpho Thomás de Aquino, Nº 430 - Centro - Motuca",
-     "cep": "14835000",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "JOSE ROBERTO LEGRAMANDI",
@@ -12197,7 +12769,17 @@
    },
    "idMunicipio": 367,
    "municipio": "NEVES PAULISTA",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-17T10:00:00",
+     "local": "Câmara Municipal de Neves Paulista",
+     "endereco": "Rua Benjamin Constant, Nº 866 - - Neves Paulista",
+     "cep": "        ",
+     "online": false,
+     "link": null,
+     "pauta": "Apresentação dos Resultados Alcançados nas Reuniões do Ano Letivo."
+    }
+   ],
    "diretoria": [
     {
      "nome": "JAIR SAES",
@@ -12253,7 +12835,17 @@
    },
    "idMunicipio": 368,
    "municipio": "NHANDEARA",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2027-01-27T10:00:00",
+     "local": "Câmara Municipal",
+     "endereco": "RUA MARIA TEODORO DA SILVEIRA, Nº 403 - CENTRO - Nhandeara",
+     "cep": "15190000",
+     "online": false,
+     "link": "https://www.google.com.br/maps/place/C%C3%A2mara+Municipal+Nhandeara/@-20.6943169,-50.0447012,17z/data=!4m6!3m5!1s0x9497d78dad010e99:0xe91b47783595d06d!8m2!3d-20.6943219!4d-50.0421263!16s%2Fg%2F1tgpz90z?entry=ttu",
+     "pauta": null
+    }
+   ],
    "diretoria": [
     {
      "nome": "LUIS EDUARDO MACHADO",
@@ -12535,13 +13127,13 @@
    "municipio": "NOVO HORIZONTE",
    "reunioes": [
     {
-     "data": "2026-11-30T17:00:00",
+     "data": "2026-12-14T17:00:00",
      "local": "DIMUTRAN",
      "endereco": "Rua São José, Nº 593 - Centro - Novo Horizonte",
      "cep": "14960066",
      "online": false,
      "link": null,
-     "pauta": "Segurança para o Natal Encantado"
+     "pauta": "Segurança para as festividades de fim de ano"
     }
    ],
    "diretoria": [
@@ -12721,17 +13313,7 @@
    },
    "idMunicipio": 389,
    "municipio": "ORLÂNDIA",
-   "reunioes": [
-    {
-     "data": "2026-11-30T18:00:00",
-     "local": "",
-     "endereco": "NÃO INFORMADO, Nº S/N - -",
-     "cep": "",
-     "online": false,
-     "link": null,
-     "pauta": "REUNIÃO PARA DIVULGAÇÃO DA PORTARIA PORTARIA Nº DIRCONSEGSP Nº 008/2026, DE 28 DE OUTUBRO DE 2026"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "HENRIQUE FERNANDES DE OLIVEIRA",
@@ -12787,17 +13369,7 @@
    },
    "idMunicipio": 390,
    "municipio": "OSASCO",
-   "reunioes": [
-    {
-     "data": "2026-12-03T19:15:00",
-     "local": "Sala Reuniões da Administração - Osasco Plaza Shop",
-     "endereco": "Rua Tenente Avelar Pires de Azevedo, Nº 81 - Centro - Osasco",
-     "cep": "06016060",
-     "online": false,
-     "link": "https://goo.gl/maps/SZcxxfKj9PXaNoum6",
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "SALPI BEDOYAN",
@@ -13147,7 +13719,17 @@
    "semDetalhe": true,
    "idMunicipio": 399,
    "municipio": "PALMEIRA D'OESTE",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-16T10:00:00",
+     "local": "Delegacia de Polícia",
+     "endereco": "AV Euclides da Cunha , Nº 45-25 - centro - Palmeira d'Oeste",
+     "cep": "15720000",
+     "online": false,
+     "link": null,
+     "pauta": "Polícia Comunitária."
+    }
+   ],
    "diretoria": [
     {
      "nome": "PEDRO HENRIQUE MARTINS BRUNASSI",
@@ -13377,17 +13959,7 @@
    },
    "idMunicipio": 404,
    "municipio": "PARAÍSO",
-   "reunioes": [
-    {
-     "data": "2026-12-10T16:00:00",
-     "local": "Rua do Café",
-     "endereco": "Rua do Café, Nº 626 - Centro - Paraíso",
-     "cep": "15825000",
-     "online": false,
-     "link": null,
-     "pauta": "Assuntos de interesse público."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "NILVA CRISTINA DA SILVA OLIVEIRA",
@@ -13443,17 +14015,7 @@
    },
    "idMunicipio": 413,
    "municipio": "PAULÍNIA",
-   "reunioes": [
-    {
-     "data": "2026-11-30T19:30:00",
-     "local": "Conseg Paulinia",
-     "endereco": "Rua Guanabara, Nº 29 - José Paulino Nogueira - Paulínia",
-     "cep": "        ",
-     "online": false,
-     "link": null,
-     "pauta": "Assuntos gerais de segurança"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "MAURÍCIO PEREIRA DOS SANTOS",
@@ -13664,7 +14226,7 @@
    "municipio": "PINDAMONHANGABA",
    "reunioes": [
     {
-     "data": "2026-11-30T10:00:00",
+     "data": "2026-12-14T10:00:00",
      "local": "SENAC PINDAMONHANGABA",
      "endereco": "Rua Suíça, Nº 1255 - Santana - Pindamonhangaba",
      "cep": "12403610",
@@ -13728,17 +14290,7 @@
    },
    "idMunicipio": 432,
    "municipio": "PINHALZINHO",
-   "reunioes": [
-    {
-     "data": "2026-12-03T19:00:00",
-     "local": "SALÃO DA SECRETARIA DA EDUCAÇÃO DE PINHALZINHO",
-     "endereco": "RUA OVIDIO ANTONIO DE LIMA, Nº 05 - CENTRO - Pinhalzinho",
-     "cep": "12995-00",
-     "online": false,
-     "link": null,
-     "pauta": "Confraternização e encerramento das atividades administrativas de 2026"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "MARCOS ANTONIO PORTELA",
@@ -13845,17 +14397,7 @@
    },
    "idMunicipio": 436,
    "municipio": "PIRACICABA",
-   "reunioes": [
-    {
-     "data": "2026-12-09T09:00:00",
-     "local": "Escritorio Maximo Advogados",
-     "endereco": "Avenida Doutor João Teodoro, Nº 1498 - Vila Rezende - Piracicaba",
-     "cep": "13405240",
-     "online": false,
-     "link": null,
-     "pauta": "Reunião da Diretoria para fechamento Anual 2026 e definição de 2027"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "EMERSON MAXIMO",
@@ -13968,15 +14510,6 @@
    "idMunicipio": 437,
    "municipio": "PIRAJU",
    "reunioes": [
-    {
-     "data": "2026-12-03T18:30:00",
-     "local": "CÂMARA MUNICIPAL DA ESTÂNCIA TURÍSTICA DE PIRAJU",
-     "endereco": "Praça Wilson Birochi, Nº 05 - Cecap - Piraju",
-     "cep": "18803028",
-     "online": false,
-     "link": "https://goo.gl/maps/dtP8fcSSZdZaPQoV6",
-     "pauta": null
-    },
     {
      "data": "2027-04-09T18:30:00",
      "local": "CÂMARA MUNICIPAL DA ESTÂNCIA TURÍSTICA DE PIRAJU",
@@ -14099,15 +14632,6 @@
    "idMunicipio": 442,
    "municipio": "PIRASSUNUNGA",
    "reunioes": [
-    {
-     "data": "2026-11-30T19:00:00",
-     "local": "Colégio Arquimedes",
-     "endereco": "Avenida das Flores, Nº 551 - Cidade Jardim - Pirassununga",
-     "cep": "13632490",
-     "online": false,
-     "link": "https://www.google.com/maps/dir//Col%C3%A9gio+Arquimedes+-+Anglo+Pirassununga+-+Av.+Fl%C3%B4res,+511+-+Cidade+Jardim,+Pirassununga+-+SP,+13632-490/@-21.9541725,-47.5406922,11.25z/data=!4m8!4m7!1m0!1m5!1m1!1s0x94c8072f78d31be1:0x9504001921198ac5!2m2!1d-47.4156419!2d-22.0200685?entry=ttu&g_ep=EgoyMDI1MTExMi4wIKXMDSoASAFQAw%3D%3D",
-     "pauta": "Atendimento a comunidade local para recepção de demandas, críticas ou sugestões para um cidade mais harmoniosa e segura."
-    },
     {
      "data": "2027-07-20T09:00:00",
      "local": "Associação Comercial - ACIP",
@@ -14285,7 +14809,17 @@
    },
    "idMunicipio": 453,
    "municipio": "PONTES GESTAL",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-14T14:30:00",
+     "local": "Câmara Municipal",
+     "endereco": "Rua Natale Pazin, Nº 575 - Centro - Pontes Gestal",
+     "cep": "15560019",
+     "online": false,
+     "link": "https://maps.app.goo.gl/kXviJukw48vUp4eLA",
+     "pauta": null
+    }
+   ],
    "diretoria": [
     {
      "nome": "SIMONE APARECIDA DE ARAÚJO OLIVEIRA",
@@ -14397,17 +14931,7 @@
    },
    "idMunicipio": 456,
    "municipio": "PORTO FELIZ",
-   "reunioes": [
-    {
-     "data": "2026-12-09T18:00:00",
-     "local": "chácara Novo mundo",
-     "endereco": "Rodovia Marechal Rondon, Nº 500 - Soamim - Porto Feliz",
-     "cep": "18546500",
-     "online": false,
-     "link": null,
-     "pauta": "Segurança no bairro PVS, implementação do botão do pânico."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "MANOELA APARECIDA MARINHO DE ALMEIDA",
@@ -14425,7 +14949,7 @@
      "cargo": "Primeiro Secretário"
     },
     {
-     "nome": "MIRIELLEN DE OLIVEIRA",
+     "nome": "Ronei Bernardes",
      "idCargo": 4,
      "cargo": "Segundo Secretário"
     },
@@ -14521,7 +15045,7 @@
    "municipio": "POTIRENDABA",
    "reunioes": [
     {
-     "data": "2026-11-30T18:30:00",
+     "data": "2026-12-21T18:30:00",
      "local": "CENTRO CULTURAL E ESC. DE ARTES, ANT. CLUBE ICARAÍ",
      "endereco": "RUA CÔNEGO TEODORO BEA, Nº 923 - CENTRO - Potirendaba",
      "cep": "15105000",
@@ -14565,17 +15089,7 @@
    "semDetalhe": true,
    "idMunicipio": 447,
    "municipio": "POÁ",
-   "reunioes": [
-    {
-     "data": "2026-12-01T10:00:00",
-     "local": "ACIPOA Associação Comercial da Cidade de Poá",
-     "endereco": "Rua Doutor Sílvio Barbosa, Nº 89 - Centro - Poá",
-     "cep": "08550060",
-     "online": false,
-     "link": null,
-     "pauta": "Tratativas e Apresentação de Plano de Segurança para as festividades de fim de ano no Comércio e Bairros."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "ADRIANA DA SILVA MONTEIRO",
@@ -14846,6 +15360,62 @@
    "presidenteFoto": null
   },
   {
+   "id": 450,
+   "nome": "PRESIDENTE EPITÁCIO",
+   "sigla": "PEC",
+   "codigoRIC": "I08PDPM4220PEC0450",
+   "situacao": 0,
+   "regiao": "I",
+   "email": "presidenteepitacio@conseg.sp.gov.br",
+   "presidente": "NELSON ROBERTO DA SILVA",
+   "eleicao": null,
+   "homologacao": "2025-03-21",
+   "oficio": "028/CECONSEG-SSP/25",
+   "policiaCivil": {
+    "idDelegacia": 90305,
+    "delegacia": "DEL.POL.PRESIDENTE EPITACIO",
+    "seccional": "DEL.SEC.PRESIDENTE VENCESLAU",
+    "departamento": "DEINTER 8 - PRESIDENTE PRUDENTE"
+   },
+   "policiaMilitar": {
+    "idCompanhia": 608422000,
+    "companhia": "2.CIA PM",
+    "batalhao": "42.BPM/I",
+    "comando": "CPI-8"
+   },
+   "idMunicipio": 466,
+   "municipio": "PRESIDENTE EPITÁCIO",
+   "reunioes": [],
+   "diretoria": [
+    {
+     "nome": "NELSON ROBERTO DA SILVA",
+     "idCargo": 1,
+     "cargo": "Presidente"
+    },
+    {
+     "nome": "FABIO RICARDO MARTELLI",
+     "idCargo": 2,
+     "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "José Aparecido da Silva",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
+    },
+    {
+     "nome": "Ilson Aparecido Martins",
+     "idCargo": 4,
+     "cargo": "Segundo Secretário"
+    },
+    {
+     "nome": "Silvio Cardoso dos Santos Roncolato",
+     "idCargo": 6,
+     "cargo": "Diretor Social"
+    }
+   ],
+   "presidenteFoto": "presidentes/450.jpg"
+  },
+  {
    "id": 1272,
    "nome": "PRESIDENTE PRUDENTE",
    "sigla": "PPR",
@@ -14947,6 +15517,15 @@
    "idMunicipio": 467,
    "municipio": "PRESIDENTE PRUDENTE",
    "reunioes": [
+    {
+     "data": "2026-12-16T19:30:00",
+     "local": "sede da A E S C",
+     "endereco": "Avenida Presidente Juscelino Kubitschek, Nº 1190 - Grupo Educacional Esquema - Presidente Prudente",
+     "cep": "19065300",
+     "online": false,
+     "link": null,
+     "pauta": "pleito eleitoral"
+    },
     {
      "data": "2027-06-25T19:30:00",
      "local": "A.E.S.C. Associação espaço saber cuidar",
@@ -15254,7 +15833,17 @@
    "semDetalhe": true,
    "idMunicipio": 483,
    "municipio": "RIBEIRÃO BONITO",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-14T19:30:00",
+     "local": "",
+     "endereco": "NÃO INFORMADO, Nº S/N - -",
+     "cep": "",
+     "online": false,
+     "link": null,
+     "pauta": "Segurança em geral"
+    }
+   ],
    "diretoria": [
     {
      "nome": "MARIA JOSE DOS SANTOS PRIOR",
@@ -15267,7 +15856,7 @@
      "cargo": "Vice-Presidente"
     },
     {
-     "nome": "JAIR BORDINHON",
+     "nome": "MARIA ELIZA LAZARINI ALBOLEIA",
      "idCargo": 3,
      "cargo": "Primeiro Secretário"
     },
@@ -15364,15 +15953,6 @@
    "municipio": "RIBEIRÃO PIRES",
    "reunioes": [
     {
-     "data": "2026-12-02T19:00:00",
-     "local": "Aciarp Associação Comercial Agrícola RP",
-     "endereco": "Rua Afonso Zampol, Nº 70 - Centro - Ribeirão Pires",
-     "cep": "09400050",
-     "online": false,
-     "link": "https://goo.gl/maps/Fw1A7p1MXBLbt6LT8",
-     "pauta": "Assuntos relacionados à segurança pública"
-    },
-    {
      "data": "2027-02-03T19:00:00",
      "local": "Aciarp Associação Comercial Agrícola RP",
      "endereco": "Rua Afonso Zampol, Nº 70 - Centro - Ribeirão Pires",
@@ -15405,57 +15985,6 @@
     },
     {
      "nome": "MAYARA CARNEIRO DA SILVA",
-     "idCargo": 6,
-     "cargo": "Diretor Social"
-    }
-   ],
-   "presidenteFoto": null
-  },
-  {
-   "id": 534,
-   "nome": "RIBEIRÃO PRETO - BONFIM PAULISTA",
-   "sigla": "RIP",
-   "codigoRIC": "I03R7DP5120RIP0534",
-   "situacao": 0,
-   "regiao": "I",
-   "email": "ribeiraopretobonfimpaulista@conseg.sp.gov.br",
-   "presidente": "MARCO ANTONIO ASSALI SIMÕES",
-   "eleicao": "2025-04-16",
-   "homologacao": "2025-07-16",
-   "oficio": "Nº 418/DIRCONSEG-SSP/25",
-   "policiaCivil": {
-    "idDelegacia": 100432,
-    "delegacia": "07º D.P. RIBEIRAO PRETO",
-    "seccional": "DEL.SEC.RIBEIRAO PRETO",
-    "departamento": "DEINTER 3 - RIBEIRAO PRETO"
-   },
-   "policiaMilitar": {
-    "idCompanhia": 603512000,
-    "companhia": "2.CIA PM",
-    "batalhao": "51.BPM/I",
-    "comando": "CPI-3"
-   },
-   "idMunicipio": 490,
-   "municipio": "RIBEIRÃO PRETO",
-   "reunioes": [],
-   "diretoria": [
-    {
-     "nome": "MARCO ANTONIO ASSALI SIMÕES",
-     "idCargo": 1,
-     "cargo": "Presidente"
-    },
-    {
-     "nome": "EDUARDO APARECIDO LIMA",
-     "idCargo": 3,
-     "cargo": "Primeiro Secretário"
-    },
-    {
-     "nome": "Jose Renato Campolongo Naves",
-     "idCargo": 4,
-     "cargo": "Segundo Secretário"
-    },
-    {
-     "nome": "LUIS CARLOS DE ALMEIDA BORGES ANTONINI",
      "idCargo": 6,
      "cargo": "Diretor Social"
     }
@@ -15602,15 +16131,6 @@
    "municipio": "RIBEIRÃO PRETO",
    "reunioes": [
     {
-     "data": "2026-12-02T13:30:00",
-     "local": "Igreja Universal do reino de Deus",
-     "endereco": "Avenida Doutor Francisco Junqueira, Nº 1461 - Jardim Mosteiro - Ribeirão Preto",
-     "cep": "14085310",
-     "online": false,
-     "link": "https://www.google.com/maps/place/Igreja+Universal/@-21.1778931,-47.8036161,17z/data=!3m1!4b1!4m6!3m5!1s0x94b9bf3335cc2ad9:0xa454f7d3ae4582dd!8m2!3d-21.1778931!4d-47.8010412!16s%2Fg%2F1tdxlzrs?entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D",
-     "pauta": "Formatura PROERD 2º semestre Reunião com os familiares, comunidade escolar e solenidades presentes."
-    },
-    {
      "data": "2027-12-02T13:30:00",
      "local": "Igreja Universal do reino de Deus",
      "endereco": "Avenida Doutor Francisco Junqueira, Nº 1461 - Jardim Mosteiro - Ribeirão Preto",
@@ -15639,6 +16159,11 @@
      "nome": "MICHEL GONÇALVES SOMMER FONSECA",
      "idCargo": 2,
      "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "RENATO ROBERTO DO NASCIMENTO",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
     },
     {
      "nome": "ROMÉLIA APARECIDA DE SOUZA",
@@ -15680,15 +16205,6 @@
    "idMunicipio": 490,
    "municipio": "RIBEIRÃO PRETO",
    "reunioes": [
-    {
-     "data": "2026-12-03T19:30:00",
-     "local": "Supera Parque",
-     "endereco": "Avenida Doutora Nadir Aguiar, Nº 1885 - Jardim Doutor Paulo Gomes Romeo - Ribeirão Preto",
-     "cep": "14056680",
-     "online": false,
-     "link": null,
-     "pauta": null
-    },
     {
      "data": "2027-02-04T19:30:00",
      "local": "Supera Parque",
@@ -15754,17 +16270,7 @@
    },
    "idMunicipio": 490,
    "municipio": "RIBEIRÃO PRETO",
-   "reunioes": [
-    {
-     "data": "2026-12-09T09:00:00",
-     "local": "Escola Estadual Expedicionários Brasileiros",
-     "endereco": "Rua Orivaldo Braga, Nº 617 - Jardim São José - Ribeirão Preto",
-     "cep": "14098080",
-     "online": false,
-     "link": null,
-     "pauta": "Relatório Polícia Militar, Relatório Polícia Civil, Relatório Guarda Civil Metropolitana, Programa vizinhança solidária-PVS e encaminhamentos."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "MAURICIO RIBEIRO DE ARRUDA",
@@ -16034,17 +16540,7 @@
    },
    "idMunicipio": 499,
    "municipio": "ROSANA",
-   "reunioes": [
-    {
-     "data": "2026-12-08T14:00:00",
-     "local": "Subprefeitura no distrito de Primavera",
-     "endereco": "Rua dos Pedreiros, Nº 850 - Primavera - Rosana",
-     "cep": "19274000",
-     "online": false,
-     "link": null,
-     "pauta": "Assuntos pertinentes a Segurança Pública no município."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "SIMEI ETORE GERMANO",
@@ -16100,17 +16596,7 @@
    },
    "idMunicipio": 500,
    "municipio": "ROSEIRA",
-   "reunioes": [
-    {
-     "data": "2026-12-01T19:00:00",
-     "local": "Apae",
-     "endereco": "Avenida São Pedro, Nº 100 - Pedro Leme - Roseira",
-     "cep": "12580502",
-     "online": false,
-     "link": null,
-     "pauta": "Atualização de todas as pautas discutidas no decorrer do ano ."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "JOICE GONÇALVES RODRIGUES",
@@ -16283,7 +16769,17 @@
    },
    "idMunicipio": 510,
    "municipio": "SALTO",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-15T19:30:00",
+     "local": "acias",
+     "endereco": "rua nove de julho, Nº 403 - centro - Salto",
+     "cep": "13327000",
+     "online": false,
+     "link": null,
+     "pauta": null
+    }
+   ],
    "diretoria": [
     {
      "nome": "VAGNER DE JESUS BARNABÉ",
@@ -16339,7 +16835,17 @@
    },
    "idMunicipio": 514,
    "municipio": "SANTA ADÉLIA",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-18T17:30:00",
+     "local": "Rua Rui Barbosa",
+     "endereco": "Rua Rui Barbosa, Nº 171 - Jd. Tangará - Santa Adélia",
+     "cep": "15950000",
+     "online": false,
+     "link": null,
+     "pauta": null
+    }
+   ],
    "diretoria": [
     {
      "nome": "TIAGO DIAS ALVES",
@@ -16412,17 +16918,7 @@
    "semDetalhe": true,
    "idMunicipio": 518,
    "municipio": "SANTA CLARA D'OESTE",
-   "reunioes": [
-    {
-     "data": "2026-12-09T14:00:00",
-     "local": "SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL",
-     "endereco": "RUA JOSÉ ROMANO LUCHETE, Nº 210 - CENTRO - Santa Clara d'Oeste",
-     "cep": "15785000",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "LAIS MARIA RIBEIRO DA SILVA",
@@ -16591,17 +17087,7 @@
    },
    "idMunicipio": 525,
    "municipio": "SANTA GERTRUDES",
-   "reunioes": [
-    {
-     "data": "2026-11-30T18:15:00",
-     "local": "Centro Cultural Isidoro Demarchi",
-     "endereco": "Rua 1, Nº 790 - Centro - Santa Gertrudes",
-     "cep": "13510023",
-     "online": false,
-     "link": null,
-     "pauta": "1-Leitura e aprovação da Ata Anterior;2-Palavra das Autoridades; 3-Policiamento no Final do Ano: horários estendidos do comércio e virada de ano; 4-Abertura para questionamentos da população."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "MARCEL ALBIS FERRO",
@@ -16710,13 +17196,13 @@
    "municipio": "SANTA LÚCIA",
    "reunioes": [
     {
-     "data": "2026-11-30T19:00:00",
+     "data": "2026-12-28T19:00:00",
      "local": "Câmara Municipal de Santa Lúcia",
      "endereco": "Rua Bento de Abreu, Nº 460 - Centro - Santa Lúcia",
      "cep": "14825009",
      "online": false,
      "link": null,
-     "pauta": "Segurança publica durante as festividades do Natal Iluminado realizado na praça central da cidade."
+     "pauta": "Resultados de 2026."
     }
    ],
    "diretoria": [
@@ -16830,17 +17316,7 @@
    },
    "idMunicipio": 535,
    "municipio": "SANTANA DE PARNAÍBA",
-   "reunioes": [
-    {
-     "data": "2026-12-10T18:30:00",
-     "local": "Câmara Municipal de Santana de Parnaíba",
-     "endereco": "Largo da Matriz, Nº 63 - Centro - Santana de Parnaíba",
-     "cep": "06501005",
-     "online": false,
-     "link": "https://www.google.com/search?q=Largo+da+Matriz%2C+63+-+Centro+-+Santana+de+Parna%C3%ADba%2FSP&rlz=1C1ONGR_pt-PTBR1086BR1086&oq=Largo+da+Matriz%2C+63+-+Centro+-+Santana+de+Parna%C3%ADba%2FSP&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIICAEQABgWGB4yBwgCEAAY7wUyBwgDEAAY7wUyCggEEAAYgAQYogQyCggFEAAYgAQYogQyCggGEAAYogQYiQXSAQkxMzkyajBqMTWoAgCwAgA&sourceid=chrome&ie=UTF-8",
-     "pauta": "- Composição da mesa que irá conduzir a reunião; - Apresentação sobre o que é o CONSEG e NAL; - Campanha BO Digital; - Palavra das autoridades; - Estatísticas do Estado e do Município; - Palavra da Comunidade (P/R); - Encerramento com a tradicional foto."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "WAGNER FRANCIOSI JUNIOR",
@@ -16897,15 +17373,6 @@
    "idMunicipio": 537,
    "municipio": "SANTO ANDRÉ",
    "reunioes": [
-    {
-     "data": "2026-11-30T19:00:00",
-     "local": "OAB - SANTO ANDRÉ",
-     "endereco": "AVENIDA PORTUGAL, Nº 233 - CENTRO - Santo André",
-     "cep": "        ",
-     "online": false,
-     "link": null,
-     "pauta": "Discutir segurança pública, dar orientações gerais sobre segurança, aproximar a comunidade com as forças de segurança (militar e civil) da área do Conseg SA Centro, receber demandas dos participantes referente à segurança, devolutivas das demandas dos meses anteriores, estatísticas pelas forças de segurança."
-    },
     {
      "data": "2026-12-28T19:00:00",
      "local": "OAB - SANTO ANDRÉ",
@@ -16971,17 +17438,7 @@
    },
    "idMunicipio": 537,
    "municipio": "SANTO ANDRÉ",
-   "reunioes": [
-    {
-     "data": "2026-12-09T19:30:00",
-     "local": "ANFITEATRO HOSP DA MULHER",
-     "endereco": "RUA AMERICA DO SUL, Nº 285 - PQ NOVO ORATÓRIO - Santo André",
-     "cep": "09270 41",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "ANTÔNIO DONIZETE DE SÁ",
@@ -17037,17 +17494,7 @@
    },
    "idMunicipio": 537,
    "municipio": "SANTO ANDRÉ",
-   "reunioes": [
-    {
-     "data": "2026-12-08T19:30:00",
-     "local": "UFABC - Universidade Federal do ABC",
-     "endereco": "Avenida dos Estados, Nº 5001 - Bangú - Santo André",
-     "cep": "09280560",
-     "online": false,
-     "link": "https://www.google.com/maps/dir//UFABC+-+Universidade+Federal+do+ABC+Av.+dos+Estados,+5001+-+Bang%C3%BA+Santo+Andr%C3%A9+-+SP+09280-560/@-23.644231,-46.5285065,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x94ce4297b7880d57:0xaeddba2a824280b6!2m2!1d-46.5285065!2d-23.644231?entry=ttu&g_ep=EgoyMDI1MDEyNi4wIKXMDSoASAFQAw%3D%3D",
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "ODILON DOS SANTOS NASCIMENTO",
@@ -17106,6 +17553,33 @@
    "reunioes": [
     {
      "data": "2026-12-15T19:30:00",
+     "local": "Auditório do Edifício Identitá",
+     "endereco": "Rua Catequese, Nº 777 - Vila Guiomar - Santo André",
+     "cep": "09090401",
+     "online": false,
+     "link": null,
+     "pauta": "Receber demandas dos participantes. Devolutivas e estatísticas pelas forças de segurança. Orientações gerais sobre segurança"
+    },
+    {
+     "data": "2027-01-19T19:30:00",
+     "local": "Auditório do Edifício Identitá",
+     "endereco": "Rua Catequese, Nº 777 - Vila Guiomar - Santo André",
+     "cep": "09090401",
+     "online": false,
+     "link": null,
+     "pauta": "Receber demandas dos participantes. Devolutivas e estatísticas pelas forças de segurança. Orientações gerais sobre segurança"
+    },
+    {
+     "data": "2027-02-16T19:30:00",
+     "local": "Auditório do Edifício Identitá",
+     "endereco": "Rua Catequese, Nº 777 - Vila Guiomar - Santo André",
+     "cep": "09090401",
+     "online": false,
+     "link": null,
+     "pauta": "Receber demandas dos participantes. Devolutivas e estatísticas pelas forças de segurança. Orientações gerais sobre segurança"
+    },
+    {
+     "data": "2027-03-16T19:30:00",
      "local": "Auditório do Edifício Identitá",
      "endereco": "Rua Catequese, Nº 777 - Vila Guiomar - Santo André",
      "cep": "09090401",
@@ -17226,15 +17700,6 @@
    "idMunicipio": 537,
    "municipio": "SANTO ANDRÉ",
    "reunioes": [
-    {
-     "data": "2026-12-07T19:00:00",
-     "local": "Rua Alcides Maia",
-     "endereco": "Rua Alcides Maia, Nº 12 - Vila Luzita - Santo André",
-     "cep": "09132030",
-     "online": false,
-     "link": null,
-     "pauta": "Demandas e devolutivas"
-    },
     {
      "data": "2027-02-01T19:00:00",
      "local": "Rua Alcides Maia",
@@ -17477,17 +17942,7 @@
    },
    "idMunicipio": 545,
    "municipio": "SANTOS",
-   "reunioes": [
-    {
-     "data": "2026-12-08T19:00:00",
-     "local": "SOCIEDADE MELHORAMENTOS DA ENCRUZILHADA",
-     "endereco": "Praça Padre Champagnat, Nº 01 - Encruzilhada - Santos",
-     "cep": "11015440",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "MILTON DO CARMO FILHO",
@@ -17602,12 +18057,12 @@
    "reunioes": [
     {
      "data": "2026-12-15T19:00:00",
-     "local": "",
-     "endereco": "NÃO INFORMADO, Nº S/N - -",
-     "cep": "",
+     "local": "2ª Companhia da Polícia Militar (2ª Cia PM)Santos",
+     "endereco": "Avenida General Francisco Glycerio, Nº 305 - Gonzaga - Santos",
+     "cep": "11065401",
      "online": false,
      "link": null,
-     "pauta": "apresentação dos resultados dos trabalhos efetuados em 2026"
+     "pauta": "apresentação dos resultados dos trabalhos efetuados em 2026 junto com a comissão de segurança municipal de Santos"
     }
    ],
    "diretoria": [
@@ -17620,6 +18075,11 @@
      "nome": "RENATA FARIA MOURÃO",
      "idCargo": 2,
      "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "AMAZOR RIBEIRO DE BARROS",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
     },
     {
      "nome": "ERIVALDO BONFIM BRANDÃO",
@@ -17660,17 +18120,7 @@
    },
    "idMunicipio": 573,
    "municipio": "SARAPUÍ",
-   "reunioes": [
-    {
-     "data": "2026-11-30T19:00:00",
-     "local": "",
-     "endereco": "RUA QUINTINO BOCAIUVA , Nº 78 - CENTRO - Sarapuí",
-     "cep": "1822500 ",
-     "online": false,
-     "link": null,
-     "pauta": "Prestação de contas e esclarecimentos de demandas"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "ELIAS BSAIBIS FAZAN",
@@ -17727,15 +18177,6 @@
    "idMunicipio": 575,
    "municipio": "SEBASTIANÓPOLIS DO SUL",
    "reunioes": [
-    {
-     "data": "2026-11-30T09:00:00",
-     "local": "CAMARA MUNICIPAL DE SEBASTIANÓPOLIS DO SUL",
-     "endereco": "RUA GESSY BORGES CANEGUIM, Nº 497 - CENTRO - Sebastianópolis do Sul",
-     "cep": "15180000",
-     "online": false,
-     "link": null,
-     "pauta": "REUNIÃO ORDINÁRIA MENSAL"
-    },
     {
      "data": "2026-12-31T09:00:00",
      "local": "CAMARA MUNICIPAL DE SEBASTIANÓPOLIS DO SUL",
@@ -18025,17 +18466,7 @@
    },
    "idMunicipio": 584,
    "municipio": "SOROCABA",
-   "reunioes": [
-    {
-     "data": "2026-12-01T19:00:00",
-     "local": "IGREJA BATISTA BOAS NOVAS",
-     "endereco": "Rua Porphyrio Loureiro, Nº 156 - Jardim Santa Rosália - Sorocaba",
-     "cep": "18090060",
-     "online": false,
-     "link": "https://www.google.com/maps/place/IGREJA+BATISTA+BOAS+NOVAS+-+SOROCABA/data=!4m2!3m1!1s0x94cf601d047c298d:0x80490f21e8ec7bee?sa=X&ved=1t:242&ictx=111",
-     "pauta": "SEGURANÇA PÚBLICA"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "VERA HELENA MIGLIARI E OLIVA DE MORAIS",
@@ -18483,17 +18914,7 @@
    },
    "idMunicipio": 547,
    "municipio": "SÃO BERNARDO DO CAMPO",
-   "reunioes": [
-    {
-     "data": "2026-12-09T19:00:00",
-     "local": "Salão Paroquial igreja Nossa Senhora do Assunção.",
-     "endereco": "Rua Cristiano Angeli, Nº 300 - Assunção - São Bernardo do Campo",
-     "cep": "09810555",
-     "online": false,
-     "link": null,
-     "pauta": "Discussão sobre demandas de segurança pública na comunidade e apresentação de ações conjuntas com as forças policiais. Encaminhamentos de propostas dos moradores e definição de responsabilidades para soluções locais."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "ROBERTO CARLOS DE ALMEIDA",
@@ -18615,17 +19036,7 @@
    },
    "idMunicipio": 547,
    "municipio": "SÃO BERNARDO DO CAMPO",
-   "reunioes": [
-    {
-     "data": "2026-12-10T19:30:00",
-     "local": "Inspetoria Regional GCMSBC - Batistini/Alvarenga",
-     "endereco": "Estrada Galvão Bueno, Nº 5142 - Batistini - São Bernardo do Campo",
-     "cep": "09842080",
-     "online": false,
-     "link": "https://www.google.com.br/maps/place/Inspetoria+Regional+GCMSBC+-+Batistini%2FAlvarenga/@-23.7558757,-46.5804966,655m/data=!3m2!1e3!4b1!4m6!3m5!1s0x94ce4120c6d581df:0xd13a9d82619a23c9!8m2!3d-23.7558757!4d-46.5779217!16s%2Fg%2F11cllqnc9s?entry=ttu&g_ep=EgoyMDI0MTIwOS4wIKXMDSoASAFQAw%3D%3D",
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "IRONILDO BOTTON",
@@ -19027,17 +19438,7 @@
    },
    "idMunicipio": 557,
    "municipio": "SÃO JOSÉ DO BARREIRO",
-   "reunioes": [
-    {
-     "data": "2026-12-10T17:30:00",
-     "local": "Câmara Municipal de São José do Barreiro",
-     "endereco": "Rua Tenente Magalhães, Nº 109 - Centro - São José do Barreiro",
-     "cep": "12830000",
-     "online": false,
-     "link": null,
-     "pauta": "SEGURANÇA PARA AS FESTIVIDADES DE FIM DE ANO"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "MARCUS VINICIUS MUNIZ",
@@ -19256,17 +19657,7 @@
    },
    "idMunicipio": 559,
    "municipio": "SÃO JOSÉ DO RIO PRETO",
-   "reunioes": [
-    {
-     "data": "2026-12-10T19:00:00",
-     "local": "pinherinho",
-     "endereco": "Rua Beatriz da Conceição, Nº 340 - Solo Sagrado - São José do Rio Preto",
-     "cep": "15044120",
-     "online": false,
-     "link": "https://www.google.com/maps/place/R.+Beatriz+da+Concei%C3%A7%C3%A3o,+340+-+Solo+Sagrado,+S%C3%A3o+Jos%C3%A9+do+Rio+Preto+-+SP,+15044-120/@-20.7806396,-49.4116693,17z/data=!3m1!4b1!4m6!3m5!1s0x94bdac56fccbd93d:0xc5bf036c35a2bfb9!8m2!3d-20.7806396!4d-49.409089!16s%2Fg%2F11g9w77fvn?entry=ttu&g_ep=EgoyMDI1MDMxOS4xIKXMDSoASAFQAw%3D%3D",
-     "pauta": "- Confraternização - Devolutivas e recesso"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "REBECA CORTEZ DE FREITAS",
@@ -19434,7 +19825,17 @@
    },
    "idMunicipio": 560,
    "municipio": "SÃO JOSÉ DOS CAMPOS",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-14T19:00:00",
+     "local": "Senac da Vila Industrial",
+     "endereco": "Rua Saigiro Nakamura, Nº 400 - Vila Industrial - São José dos Campos",
+     "cep": "12220280",
+     "online": false,
+     "link": null,
+     "pauta": "Balanço das atividades dos Conseg's Leste e Suleste Confraternização"
+    }
+   ],
    "diretoria": [
     {
      "nome": "ERICK THIAGO ROSA",
@@ -19452,12 +19853,12 @@
      "cargo": "Primeiro Secretário"
     },
     {
-     "nome": "EUNICE FERREIRA DA ROCHA",
+     "nome": "JOSÉ DONIZETTI DOS SANTOS",
      "idCargo": 4,
      "cargo": "Segundo Secretário"
     },
     {
-     "nome": "INES DE FATIMA ARAUJO ARANTES",
+     "nome": "FÁBIO JOSÉ AGOSTINHO",
      "idCargo": 6,
      "cargo": "Diretor Social"
     }
@@ -19693,17 +20094,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-09T19:00:00",
-     "local": "EDUCANDÁRIO DOM DUARTE(LIGA DAS SENHORAS CATÓLICAS",
-     "endereco": "AV. ENGENHEIRO HEITOR ANTONIO EIRAS GARCIA, Nº 5.985 - JARDIM EDUCANDÁRIO - São Paulo",
-     "cep": "        ",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "MILTON MARTINS",
@@ -19815,17 +20206,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-10T19:45:00",
-     "local": "Igreja Vida Nova ( em frente ao Corpo de Bombeiros",
-     "endereco": "Rua Doutor João Inácio Teixeira, Nº 78 - Vila Bertioga - São Paulo",
-     "cep": "03181070",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "ÂNGELO VANDERLEI FURINO",
@@ -19856,6 +20237,57 @@
    "presidenteFoto": "presidentes/693.jpg"
   },
   {
+   "id": 1274,
+   "nome": "SÃO PAULO - AMERICANÓPOLIS",
+   "sigla": "AME",
+   "codigoRIC": "C02297D0320AME1274",
+   "situacao": 0,
+   "regiao": "C",
+   "email": "americanopolis@conseg.sp.gov.br",
+   "presidente": "MARCO ANTONIO DOS SANTOS VECHIES",
+   "eleicao": null,
+   "homologacao": null,
+   "oficio": null,
+   "policiaCivil": {
+    "idDelegacia": 10370,
+    "delegacia": "97º D.P. AMERICANOPOLIS",
+    "seccional": "DEL.SEC.2º SUL",
+    "departamento": "DECAP"
+   },
+   "policiaMilitar": {
+    "idCompanhia": 502032000,
+    "companhia": "2.CIA PM",
+    "batalhao": "3.BPM/M",
+    "comando": "CPA/M-2"
+   },
+   "idMunicipio": 565,
+   "municipio": "SÃO PAULO",
+   "reunioes": [],
+   "diretoria": [
+    {
+     "nome": "MARCO ANTONIO DOS SANTOS VECHIES",
+     "idCargo": 1,
+     "cargo": "Presidente"
+    },
+    {
+     "nome": "SERGIO RODRIGUES TEIXEIRA",
+     "idCargo": 2,
+     "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "JOÃO PEREIRA LIMA JUNIOR",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
+    },
+    {
+     "nome": "VALDOMIRO PINHEIRO DOS SANTOS",
+     "idCargo": 6,
+     "cargo": "Diretor Social"
+    }
+   ],
+   "presidenteFoto": null
+  },
+  {
    "id": 699,
    "nome": "SÃO PAULO - ARTHUR ALVIM",
    "sigla": "ARA",
@@ -19881,17 +20313,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-01T19:30:00",
-     "local": "Igreja São Francisco de Assis dos Pequeninos",
-     "endereco": "Av. Waldemar Tietz, Nº 840 - Cohab - I - São Paulo",
-     "cep": "03589-00",
-     "online": false,
-     "link": null,
-     "pauta": "Atendimento ao Publico Devolução de demandas"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "JURANDIR DE MORAES GUES",
@@ -19947,17 +20369,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-02T19:00:00",
-     "local": "Salão da Paróquia São Luiz Gonzaga",
-     "endereco": "Rua Andrea Del Castagno, Nº 49 - Vila Santa Maria - São Paulo",
-     "cep": "        ",
-     "online": false,
-     "link": "https://goo.gl/maps/Ct7to1ED21RQJ2i48",
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "CLÁUDIO DUARTE JUNIOR",
@@ -20008,7 +20420,17 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-15T19:00:00",
+     "local": "Igreja Nossa Senhora da Achiropita",
+     "endereco": "Rua Treze de Maio, Nº 478 - Bela Vista - São Paulo",
+     "cep": "01327000",
+     "online": false,
+     "link": null,
+     "pauta": "Reunião Festiva"
+    }
+   ],
    "diretoria": [
     {
      "nome": "SILVANA SILVA DA CUNHA",
@@ -20067,11 +20489,11 @@
    "reunioes": [
     {
      "data": "2026-12-15T19:00:00",
-     "local": "",
-     "endereco": "NÃO INFORMADO, Nº S/N - -",
-     "cep": "",
+     "local": "Colégio Agostitniano São José",
+     "endereco": "Rua Marquês de Abrantes, Nº 405 - Chácara Tatuapé - São Paulo",
+     "cep": "03060020",
      "online": false,
-     "link": null,
+     "link": "https://goo.gl/maps/joSPULmw3VhhYtmE8",
      "pauta": "Reunião Ordinária"
     },
     {
@@ -20252,15 +20674,6 @@
    "municipio": "SÃO PAULO",
    "reunioes": [
     {
-     "data": "2026-12-02T19:30:00",
-     "local": "SENAI THEOBALDO DE NIGRES",
-     "endereco": "RUA BRESSER, Nº 2.315 - BRAS - São Paulo",
-     "cep": "        ",
-     "online": false,
-     "link": "https://www.google.com.br/maps/place/R.+Bresser,+2315+-+Mooca,+S%C3%A3o+Paulo+-+SP,+03162-030/@-23.5490028,-46.6036745,17z/data=!3m1!4b1!4m6!3m5!1s0x94ce5930faa18245:0x2840e97209769aa0!8m2!3d-23.5490077!4d-46.6010996!16s%2Fg%2F11bw42z2lz?entry=ttu&g_ep=EgoyMDI0MTAwMi4xIKXMDSoASAFQAw%3D%3D",
-     "pauta": "Segurança Pública"
-    },
-    {
      "data": "2027-01-13T19:30:00",
      "local": "ADMINISTRAÇÃO CENTRAL DO SESC",
      "endereco": "Avenida Álvaro Ramos, Nº 991 - Quarta Parada - São Paulo",
@@ -20325,17 +20738,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-02T19:30:00",
-     "local": "Universidade São Judas Tadeu",
-     "endereco": "Avenida Dr. Vital Brasil, Nº 1000 - Butantã - São Paulo",
-     "cep": "05503000",
-     "online": false,
-     "link": null,
-     "pauta": "-Abertura pelo Presidente; -Apresentação da mesa; -Fala dos membros natos; -Fala dos órgãos convidados; -Informes gerais; -Abertura para as demandas da população presente; -Encerramento."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "FÁBIO DE TOLEDO",
@@ -20391,17 +20794,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-03T19:00:00",
-     "local": "SENAI CARLOS PASQUALE",
-     "endereco": "RUA MUNIZ DE SOUZA, Nº 03 - CAMBUCI - São Paulo",
-     "cep": "        ",
-     "online": false,
-     "link": null,
-     "pauta": "1- Saudação às Bandeiras 2- Mensagem de Boas Vindas ao Ano Novo a apresentação das autoridades 3- Apresentação de dados quantitativos (PM) 4- Fala das Autoridades 5- Video ou palestra ( a definir )"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "FABIO COTAIT",
@@ -20457,7 +20850,17 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-14T19:00:00",
+     "local": "Associação Católica Kolping",
+     "endereco": "Rua Barão do Triunfo, Nº 1213 - Brooklin Paulista - São Paulo",
+     "cep": "04602005",
+     "online": false,
+     "link": null,
+     "pauta": "Ultima reunião do ano do Conseg Campo Belo, onde haverá uma pequena cofraternização e homenagem aos policiais da nossa área."
+    }
+   ],
    "diretoria": [
     {
      "nome": "HUMBERTO BOCHENEK VISONE",
@@ -20681,17 +21084,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-01T19:30:00",
-     "local": "E.E. PADRE MANUEL DA NÓBREGA(COLÉGIO MATÃO)",
-     "endereco": "RUA SANTA PRISCA, Nº 122 - CASA VERDE - São Paulo",
-     "cep": "        ",
-     "online": false,
-     "link": null,
-     "pauta": "Demandas de segurança pública."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "VICENTE D'ERRICO NETTO",
@@ -20803,7 +21196,98 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2027-02-22T20:00:00",
+     "local": "Residencial Casa Nobre",
+     "endereco": "Rua Sassaki, Nº 50 - Vila Marari - São Paulo",
+     "cep": "04403000",
+     "online": false,
+     "link": null,
+     "pauta": "Reunião com a comunidade."
+    },
+    {
+     "data": "2027-03-22T20:00:00",
+     "local": "E. E. Prof. Zenaide Lopes de Oliveira Godoy",
+     "endereco": "Rua Celso dos Santos, Nº 387 - Cidade Ademar - São Paulo",
+     "cep": "        ",
+     "online": false,
+     "link": null,
+     "pauta": "Reunião com a comunidade."
+    },
+    {
+     "data": "2027-04-26T20:00:00",
+     "local": "Colégio Adventista de Cidade Ademar",
+     "endereco": "Rua Prof. Felício Cintra do Prado, Nº 219 - Cidade Ademar - São Paulo",
+     "cep": "        ",
+     "online": false,
+     "link": null,
+     "pauta": "Reunião com a comunidade."
+    },
+    {
+     "data": "2027-05-24T20:00:00",
+     "local": "E.E. PROF. JOSÉ HERMENEGILDO LEONI",
+     "endereco": "Rua Domênico Palma, Nº 451 - Cupecê - São Paulo",
+     "cep": "04652234",
+     "online": false,
+     "link": null,
+     "pauta": "Reunião com a comunidade."
+    },
+    {
+     "data": "2027-06-21T20:00:00",
+     "local": "Sociedade Amigos Unidos de Vila Joaniza",
+     "endereco": "Rua Agostinho Pereira Bacelar, Nº 69 - Vila Marari - São Paulo",
+     "cep": "04401230",
+     "online": false,
+     "link": null,
+     "pauta": "Reunião com a comunidade."
+    },
+    {
+     "data": "2027-07-26T20:00:00",
+     "local": "IGREJA BATISTA NOVA ALIANÇA",
+     "endereco": "RUA DOMENICO PALMA, Nº 85 - - São Paulo",
+     "cep": "        ",
+     "online": false,
+     "link": null,
+     "pauta": "Reunião com a comunidade."
+    },
+    {
+     "data": "2027-08-23T20:00:00",
+     "local": "E.E. Profa. Dulce Carneiro",
+     "endereco": "Travessa Grande Madrugada, Nº 53 - Vila Marari - São Paulo",
+     "cep": "04401010",
+     "online": false,
+     "link": null,
+     "pauta": "Reunião com a comunidade."
+    },
+    {
+     "data": "2027-09-27T20:00:00",
+     "local": "Cond. Residencial Jardim Umuarama",
+     "endereco": "Rua Manguaba, Nº 292 - Jardim Umuarama - São Paulo",
+     "cep": "04650020",
+     "online": false,
+     "link": null,
+     "pauta": "Reunião com a comunidade."
+    },
+    {
+     "data": "2027-10-18T20:00:00",
+     "local": "E.E. PROFº LUIZ SIMIONE",
+     "endereco": "RUA FRANCISCO LOPES PINTO, Nº 282 - JARDIM PRUDÊNCIA - São Paulo",
+     "cep": "        ",
+     "online": false,
+     "link": null,
+     "pauta": "Reunião com a comunidade."
+    },
+    {
+     "data": "2027-11-22T20:00:00",
+     "local": "Cond. Conjunto residência Araguaia",
+     "endereco": "Rua Vicente Pereira de Assunção, Nº 55 - Vila Constança - São Paulo",
+     "cep": "04658000",
+     "online": false,
+     "link": null,
+     "pauta": "Reunião com a comunidade."
+    }
+   ],
    "diretoria": [
     {
      "nome": "PAULO ROBERTO SILVA SANTOS",
@@ -20981,17 +21465,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-12T19:00:00",
-     "local": "",
-     "endereco": "NÃO INFORMADO, Nº S/N - -",
-     "cep": "",
-     "online": false,
-     "link": null,
-     "pauta": "FÉRIAS."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "MARIA LOURENÇO DE JESUS ROCHA",
@@ -21042,17 +21516,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-07T19:00:00",
-     "local": "Hospital Sírio Libanês - Auditório IEP",
-     "endereco": "Rua Professor Daher Cutait, Nº 69 - Bela Vista - São Paulo",
-     "cep": "01308060",
-     "online": false,
-     "link": "https://www.google.com/maps/place/R.+Prof.+Daher+Cutait,+69+-+Bela+Vista,+S%C3%A3o+Paulo+-+SP,+01308-060/data=!4m2!3m1!1s0x94ce59cf21aab8cf:0xacca6971f938080e?sa=X&ved=1t:242&ictx=111",
-     "pauta": "Reunião de confraternização"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "MARTA LILIA PORTA",
@@ -21215,6 +21679,57 @@
    "presidenteFoto": "presidentes/696.jpg"
   },
   {
+   "id": 633,
+   "nome": "SÃO PAULO - FREGUESIA DO Ó",
+   "sigla": "FRO",
+   "codigoRIC": "C03428D1810FRO0633",
+   "situacao": 0,
+   "regiao": "C",
+   "email": "spfreguesiadoo@conseg.sp.gov.br",
+   "presidente": "NATÁLIA MARTINEZ MARIANO CANOVA",
+   "eleicao": "2017-08-11",
+   "homologacao": "2017-08-17",
+   "oficio": "844/2017",
+   "policiaCivil": {
+    "idDelegacia": 20128,
+    "delegacia": "28º D.P. FREGUESIA DO O",
+    "seccional": "DEL.SEC.4º NORTE",
+    "departamento": "DECAP"
+   },
+   "policiaMilitar": {
+    "idCompanhia": 503181000,
+    "companhia": "1.CIA PM",
+    "batalhao": "18.BPM/M",
+    "comando": "CPA/M-3"
+   },
+   "idMunicipio": 565,
+   "municipio": "SÃO PAULO",
+   "reunioes": [],
+   "diretoria": [
+    {
+     "nome": "NATÁLIA MARTINEZ MARIANO CANOVA",
+     "idCargo": 1,
+     "cargo": "Presidente"
+    },
+    {
+     "nome": "ANTONIO CARLOS REGATTIERI",
+     "idCargo": 2,
+     "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "DANIEL GALANO JÚNIOR",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
+    },
+    {
+     "nome": "SILVANA MARIA KRASAUSKAS PELISSER",
+     "idCargo": 4,
+     "cargo": "Segundo Secretário"
+    }
+   ],
+   "presidenteFoto": null
+  },
+  {
    "id": 729,
    "nome": "SÃO PAULO - GRAJAÚ",
    "sigla": "GRA",
@@ -21240,7 +21755,26 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-15T19:30:00",
+     "local": "Ceu Vila Rubi",
+     "endereco": "Rua Domingos Tarroso, Nº 101 - Vila Rubi - São Paulo",
+     "cep": "04823090",
+     "online": false,
+     "link": null,
+     "pauta": "Reunião e Confraternização"
+    },
+    {
+     "data": "2029-04-16T19:30:00",
+     "local": "Ceu Vila Rubi",
+     "endereco": "Rua Domingos Tarroso, Nº 101 - Vila Rubi - São Paulo",
+     "cep": "04823090",
+     "online": false,
+     "link": null,
+     "pauta": "eleição para o Bienio 2025 a 2027"
+    }
+   ],
    "diretoria": [
     {
      "nome": "CHRISTIAN LISBOA FABALET",
@@ -21550,17 +22084,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-01T19:30:00",
-     "local": "Edíficio Birman 32",
-     "endereco": "Avenida Brigadeiro Faria Lima, Nº 3732 - Itaim Bibi - São Paulo",
-     "cep": "04538132",
-     "online": false,
-     "link": "https://www.google.com/maps/place/B32/@-23.5900302,-46.6859496,16.25z/data=!4m6!3m5!1s0x94ce5744eceb8b1f:0xb9bfba8dfe8e4fcb!8m2!3d-23.589017!4d-46.6821967!16s%2Fg%2F11c1hdvv07?entry=ttu&g_ep=EgoyMDI2MDkyNy4xIKXMDSoASAFQAw%3D%3D",
-     "pauta": "1. Pronunciamento do Capitão Augusto Menezes e Delegado Dr. José Eduardo/Dr. Rodrigo Salgado da Costa; 2. Demandas relativas à zeladoria com a presença da Sra. Francisca Henrique de Oliveira – Coordenadora de Governo Local da Subprefeitura de Pinheiros; 3. As demandas relacionadas à CET, SPTrans, Conselho Tutelar, poluição sonora ou visual, Iluminação, comércio etc. deverão ser apresentadas com protocolo no 156."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "LUZIA MAZIEIRO FERNANDES",
@@ -21784,17 +22308,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-10T20:00:00",
-     "local": "Paróquia Sagrado Coração de Jesus",
-     "endereco": "Rua Francisco Ferrari, Nº 130 - Parque Continental - São Paulo",
-     "cep": "05328040",
-     "online": false,
-     "link": null,
-     "pauta": "1 - Apresentação da pauta. 2 - Apresentação dos membros da mesa. 3 - Leitura da ata da reunião anterior. 4 - Fala da PM. 5 - Fala da PC. 6 - Fala da GCM. 7 - Fala da CET. 8 - Fala da Subprefeitura do Butantã. 9 - Fala da Subprefeitura da Lapa. 10 - Abertura da palavra aos participantes na seguinte ordem: 1 - PM. 2 - PC. 3 - GCM. 4 - CET. 5 - Subprefeitura do Butantã. 6 - Subprefeitura da Lapa."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "VINICIUS SCRIVANI DA VEIGA",
@@ -21952,17 +22466,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-07T19:30:00",
-     "local": "CEAP",
-     "endereco": "Rua José Vieira Martins , Nº 270 - Jardim Itapura - São Paulo",
-     "cep": "04466020",
-     "online": false,
-     "link": "https://goo.gl/maps/hrvYBtDCjEcrBL359",
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "DURVAL MARQUES DOS SANTOS",
@@ -22018,17 +22522,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-10T19:00:00",
-     "local": "CÉU TRÊS LAGOS",
-     "endereco": "Rua Maria Moura da Conceição, Nº S/N - JARDIM TRÊS CORAÇÕES - São Paulo",
-     "cep": "04855257",
-     "online": false,
-     "link": null,
-     "pauta": "O Conseg Jardim Mirna, com o objetivo de constituir um canal de participação cidadã com a Policia Militar, Policia Civil, Guarda Municipal, entre outros órgãos públicos no encaminhamento e resoluções legitimas da comunidade, tem a honra de convidar todos os moradores de região para nossas reuniões mensais."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "JACQUELINE SUZAN JESUS SOUZA",
@@ -22171,6 +22665,62 @@
    "presidenteFoto": null
   },
   {
+   "id": 711,
+   "nome": "SÃO PAULO - JARDINS e PAULISTA",
+   "sigla": "JDP",
+   "codigoRIC": "C01178D1130JDP0711",
+   "situacao": 0,
+   "regiao": "C",
+   "email": "spjardinspaulista@conseg.sp.gov.br",
+   "presidente": "RODRIGO MENDES PEREIRA SALLES",
+   "eleicao": "2017-04-10",
+   "homologacao": "2017-07-10",
+   "oficio": "425/2017",
+   "policiaCivil": {
+    "idDelegacia": 10342,
+    "delegacia": "78º D.P. JARDINS",
+    "seccional": "DEL.SEC.1º CENTRO",
+    "departamento": "DECAP"
+   },
+   "policiaMilitar": {
+    "idCompanhia": 501113000,
+    "companhia": "3.CIA PM",
+    "batalhao": "11.BPM/M",
+    "comando": "CPA/M-1"
+   },
+   "idMunicipio": 565,
+   "municipio": "SÃO PAULO",
+   "reunioes": [],
+   "diretoria": [
+    {
+     "nome": "RODRIGO MENDES PEREIRA SALLES",
+     "idCargo": 1,
+     "cargo": "Presidente"
+    },
+    {
+     "nome": "NEUSA INÊS PEREIRA",
+     "idCargo": 2,
+     "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "MARIA THEREZA DE ALMEIDA NETTO CABRAL",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
+    },
+    {
+     "nome": "ELMICE SOARES MASTABI",
+     "idCargo": 4,
+     "cargo": "Segundo Secretário"
+    },
+    {
+     "nome": "MARIA ANGELICA PELEGRINE",
+     "idCargo": 6,
+     "cargo": "Diretor Social"
+    }
+   ],
+   "presidenteFoto": null
+  },
+  {
    "id": 707,
    "nome": "SÃO PAULO - JAÇANÃ",
    "sigla": "JAC",
@@ -22220,6 +22770,62 @@
     }
    ],
    "presidenteFoto": null
+  },
+  {
+   "id": 508,
+   "nome": "SÃO PAULO - LAPA",
+   "sigla": "LAP",
+   "codigoRIC": "C0537DP0410LAP0508",
+   "situacao": 0,
+   "regiao": "C",
+   "email": "splapa@conseg.sp.gov.br",
+   "presidente": "FLÁVIA AMORIM MAIA",
+   "eleicao": "2025-04-16",
+   "homologacao": "2025-08-25",
+   "oficio": "Nº 480/DIRCONSEG-SSP/25",
+   "policiaCivil": {
+    "idDelegacia": 10307,
+    "delegacia": "07º D.P. LAPA",
+    "seccional": "DEL.SEC.3º OESTE",
+    "departamento": "DECAP"
+   },
+   "policiaMilitar": {
+    "idCompanhia": 505041000,
+    "companhia": "1.CIA PM",
+    "batalhao": "4.BPM/M",
+    "comando": "CPA/M-5"
+   },
+   "idMunicipio": 565,
+   "municipio": "SÃO PAULO",
+   "reunioes": [],
+   "diretoria": [
+    {
+     "nome": "FLÁVIA AMORIM MAIA",
+     "idCargo": 1,
+     "cargo": "Presidente"
+    },
+    {
+     "nome": "GIOVANNI RINALDO JÚNIOR",
+     "idCargo": 2,
+     "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "EDUARDO GANDRA COUTO FERREIRA",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
+    },
+    {
+     "nome": "VANIA MARIA GATTI",
+     "idCargo": 4,
+     "cargo": "Segundo Secretário"
+    },
+    {
+     "nome": "MARCO AURELIO ESCUDEIRO",
+     "idCargo": 6,
+     "cargo": "Diretor Social"
+    }
+   ],
+   "presidenteFoto": "presidentes/508.jpg"
   },
   {
    "id": 498,
@@ -22322,17 +22928,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-01T19:00:00",
-     "local": "AUDITÓRIO DA DIRETORIA DE ENSINO LESTE 5",
-     "endereco": "Rua Celso de Azevedo Marques, Nº 502 - Parque da Mooca - São Paulo",
-     "cep": "03122010",
-     "online": false,
-     "link": "https://www.google.com.br/maps/place/Rua+Celso+de+Azevedo+Marques,+502+-+Parque+da+Mooca,+S%C3%A3o+Paulo+-+SP,+03122-010/@-23.5692049,-46.5959295,701m/data=!3m2!1e3!4b1!4m6!3m5!1s0x94ce5954d2d1cef9:0xe7ea019e042268fc!8m2!3d-23.5692098!4d-46.5933546!16s%2Fg%2F11kqfxglrw?entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw%3D%3D",
-     "pauta": "segurança pública"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "SANDRA REGINA CÁSSIA MOLINA",
@@ -22548,15 +23144,6 @@
    "municipio": "SÃO PAULO",
    "reunioes": [
     {
-     "data": "2026-12-10T18:45:00",
-     "local": "Colégio Saint Clair",
-     "endereco": "Rua Coronel Emídio Piedade, Nº 604 - Pari - São Paulo",
-     "cep": "03018010",
-     "online": false,
-     "link": null,
-     "pauta": null
-    },
-    {
      "data": "2027-02-25T18:45:00",
      "local": "Colégio Saint Clair",
      "endereco": "Rua Coronel Emídio Piedade, Nº 604 - Pari - São Paulo",
@@ -22706,17 +23293,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-08T18:00:00",
-     "local": "Sede deste Conselho",
-     "endereco": "Avenida Maria Luiza Americano, Nº 1.217 - Cidade Líder - São Paulo",
-     "cep": "08275000",
-     "online": false,
-     "link": null,
-     "pauta": "NÃO HAVERÁ REUNIÃO, SOMENTE CONFRATERNIZAÇÃO"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "JAIME ISSAO SATO",
@@ -22772,7 +23349,17 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-29T18:00:00",
+     "local": "Paróquia Santa Rita de Cássia",
+     "endereco": "Rua Fritz Jank, Nº 40 - Parque Novo Mundo - São Paulo",
+     "cep": "02181120",
+     "online": false,
+     "link": null,
+     "pauta": "Reunião impossibilitada de acontecer devido a disponibilidade de local"
+    }
+   ],
    "diretoria": [
     {
      "nome": "MARGARETE CRISTINA DOS SANTOS",
@@ -22828,7 +23415,17 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-14T19:30:00",
+     "local": "OAB Tatuapé",
+     "endereco": "Rua Antônio Macedo, Nº 374 - Parque São Jorge - São Paulo",
+     "cep": "03087010",
+     "online": false,
+     "link": null,
+     "pauta": "Abertura dos trabalhos com saudação ao Hino Nacional Composição da Mesa Considerações Gerais Palavras dos membros da Mesa com devolutivas Espaço munícipe - Apresentação de Demandas"
+    }
+   ],
    "diretoria": [
     {
      "nome": "EDUARDO DE ALMEIDA BATISTA ALVES",
@@ -22881,13 +23478,13 @@
    "municipio": "SÃO PAULO",
    "reunioes": [
     {
-     "data": "2026-12-08T19:00:00",
-     "local": "1001 GRAUS PIZZA BAR",
-     "endereco": "Rua Francisco José da Cruz, Nº 26 - Vila Ema - São Paulo",
-     "cep": "03283010",
+     "data": "2027-02-16T19:00:00",
+     "local": "Sociedade Amigos de Vila Alpina - SAVALP",
+     "endereco": "Rua Barão de Itapõa, Nº 67 - Vila Alpina - São Paulo",
+     "cep": "03205-00",
      "online": false,
-     "link": null,
-     "pauta": "PREVENÇÃO E MANUTENÇÃO DA ORDEM E SEGURANÇA PÚBLICA MUNICIPAL"
+     "link": "https://www.google.com/maps/place/R.+Bar%C3%A3o+de+Itapo%C3%A1,+67+-+Vila+Alpina,+S%C3%A3o+Paulo+-+SP,+03205-000/@-23.599505,-46.5654236,17z/data=!3m1!4b1!4m5!3m4!1s0x94ce5c57e0a3acbf:0xff2ac7ac6e15a904!8m2!3d-23.5995099!4d-46.5632349",
+     "pauta": "REUNIÃO PARA TRATARMOS DA SEGURANÇA PUBLICA DOS BAIRROS DO 42º DPJ E DA 3ª CIA DO 21º BPMM"
     }
    ],
    "diretoria": [
@@ -22945,7 +23542,17 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-15T19:30:00",
+     "local": "Associação Beneficência Abuse Capoeira",
+     "endereco": "Rua Manuel Leiroz, Nº 115 - Vila Penteado - São Paulo",
+     "cep": "03735180",
+     "online": false,
+     "link": null,
+     "pauta": "Demandas municipes"
+    }
+   ],
    "diretoria": [
     {
      "nome": "OSNI PANDORI",
@@ -23062,17 +23669,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-01T19:00:00",
-     "local": "Subprefeitura de Perus",
-     "endereco": "Rua Ylidio FIgueiredo, Nº 349 - Perus - São Paulo",
-     "cep": "05204020",
-     "online": false,
-     "link": null,
-     "pauta": "Retorono das demandas de Seguranca Publica, Pavimento Publico, Transporte Piublico (rodoanel),Melhorias Local, Zeladoria, Saneamento Publico, 156"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "WILLIAMS FERNANDES DA SILVA",
@@ -23184,17 +23781,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-08T19:30:00",
-     "local": "CONSEG PIRITUBA",
-     "endereco": "Avenida Santa Mônica, Nº 809 - Jardim Santa Mônica - São Paulo",
-     "cep": "05171000",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "CONCEIÇÃO APARECIDA MARAFANTI",
@@ -23418,27 +24005,12 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-01T19:15:00",
-     "local": "Edificio Atlanta",
-     "endereco": "Avenida Angélica, Nº 688 - Santa Cecília - São Paulo",
-     "cep": "01228000",
-     "online": false,
-     "link": null,
-     "pauta": "Demandas dos municipes."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "MARCO ANTONIO DE MARCO",
      "idCargo": 1,
      "cargo": "Presidente"
-    },
-    {
-     "nome": "BRUNO MAIA",
-     "idCargo": 2,
-     "cargo": "Vice-Presidente"
     },
     {
      "nome": "THAIS BORGES CHAGAS",
@@ -23484,17 +24056,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-08T19:30:00",
-     "local": "Condomínio Parque da Cidade",
-     "endereco": "Avenida das Nações Unidas, Nº 14401 - Vila Gertrudes - São Paulo",
-     "cep": "04794000",
-     "online": false,
-     "link": null,
-     "pauta": "Reunião Mensal Ordinária"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "LUCIANA RAMOS VIEIRA",
@@ -24144,6 +24706,62 @@
    "presidenteFoto": null
   },
   {
+   "id": 663,
+   "nome": "SÃO PAULO - VILA AMÁLIA",
+   "sigla": "VAM",
+   "codigoRIC": "C03438D0930VAM0663",
+   "situacao": 0,
+   "regiao": "C",
+   "email": "spvilaamalia@conseg.sp.gov.br",
+   "presidente": "LOURDES PEDROSO DE FREITAS",
+   "eleicao": "2019-05-29",
+   "homologacao": "2018-08-28",
+   "oficio": "Nº 363/2018",
+   "policiaCivil": {
+    "idDelegacia": 20138,
+    "delegacia": "38º D.P. VILA AMALIA",
+    "seccional": "DEL.SEC.4º NORTE",
+    "departamento": "DECAP"
+   },
+   "policiaMilitar": {
+    "idCompanhia": 503093000,
+    "companhia": "3.CIA PM",
+    "batalhao": "9.BPM/M",
+    "comando": "CPA/M-3"
+   },
+   "idMunicipio": 565,
+   "municipio": "SÃO PAULO",
+   "reunioes": [],
+   "diretoria": [
+    {
+     "nome": "LOURDES PEDROSO DE FREITAS",
+     "idCargo": 1,
+     "cargo": "Presidente"
+    },
+    {
+     "nome": "MARILENE SIMPLÍCIO MATOS",
+     "idCargo": 2,
+     "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "PATRICIA MAGDA GIRO LOBO BELLI",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
+    },
+    {
+     "nome": "ELIZABETH NASCIMENTO DOS SANTOS",
+     "idCargo": 4,
+     "cargo": "Segundo Secretário"
+    },
+    {
+     "nome": "ODAIR MARILLA PRIETO",
+     "idCargo": 6,
+     "cargo": "Diretor Social"
+    }
+   ],
+   "presidenteFoto": null
+  },
+  {
    "id": 681,
    "nome": "SÃO PAULO - VILA BRASILÂNDIA",
    "sigla": "VIB",
@@ -24169,17 +24787,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-03T19:00:00",
-     "local": "Rua joão Luiz calheiros 40- Brasilândia",
-     "endereco": "Rua João Luiz Calheiros, Nº 40 - Parque São Luís - São Paulo",
-     "cep": "02842270",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "RONDON CARDOSO DE BARROS",
@@ -24291,17 +24899,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-01T19:30:00",
-     "local": "Teatro Drummond - Vila Formosa",
-     "endereco": "Praça Nossa Senhora das Vitórias, Nº 92 - Vila Formosa - São Paulo",
-     "cep": "03356030",
-     "online": false,
-     "link": "https://www.google.com/maps/place/Teatro+Drummond/@-23.5643098,-46.5514906,567m/data=!3m1!1e3!4m6!3m5!1s0x94ce5dd19957cae1:0x1d5a538c56371021!8m2!3d-23.5644373!4d-46.5492161!16s%2Fg%2F1ptzdgh2d?entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoASAFQAw%3D%3D",
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "WILSON DE PAIVA ROSSI",
@@ -24403,17 +25001,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-09T19:30:00",
-     "local": "Auditório da Sub Prefeitura Santana/Tucuruvi",
-     "endereco": "Avenida Tucuruvi, Nº 808 - Tucuruvi - São Paulo",
-     "cep": "02304002",
-     "online": false,
-     "link": null,
-     "pauta": null
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "CLEUSA DE FÁTIMA RODRIGUES DA COSTA",
@@ -24530,7 +25118,17 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-14T19:00:00",
+     "local": "IGREJA MESQUITA",
+     "endereco": "Av. Yervant Kissajikian ( esquina com a Rua David Eid), Nº 1.130 - Vilal Constanlcia - São Paulo",
+     "cep": "04657001",
+     "online": false,
+     "link": null,
+     "pauta": "Segurança na região, estreitar laços com os órgãos públicos, cooperação e o bem estar da comunidade. Apoio: - PM, PC e GCM; - Subprefeituras(Sto Amaro / Cid Ademar); - CET; - SPTrans; ### O Dr Solano vai palestrar sobre \"O que somos\" ### O Presidente Moreira vai fazer considerações finais ### Logo após, haverá uma confraternização entre os presentes"
+    }
+   ],
    "diretoria": [
     {
      "nome": "VALDECI ALVES DE MELO MOREIRA",
@@ -24586,17 +25184,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-01T19:00:00",
-     "local": "Associação Comercial de São Paulo - Oeste",
-     "endereco": "Rua Pio XI, Nº 418 - Alto da Lapa - São Paulo",
-     "cep": "05060000",
-     "online": false,
-     "link": null,
-     "pauta": "Dialogar com a comunidade e as Instituições Públicas da nossa região visando solucionar problemas, receber elogios"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "ROBERTO DA COSTA BORTONI",
@@ -24815,17 +25403,7 @@
    },
    "idMunicipio": 565,
    "municipio": "SÃO PAULO",
-   "reunioes": [
-    {
-     "data": "2026-12-08T19:30:00",
-     "local": "Associação Comercial de São Paulo",
-     "endereco": "Rua Luiz Braile , Nº 08 - Vila Bonilha - São Paulo",
-     "cep": "02935140",
-     "online": false,
-     "link": null,
-     "pauta": "REUNIÃO MENSAL CONSEG VILA PEREIRA BARRETO"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "LUCAS DA SILVA WRIGG",
@@ -25000,22 +25578,88 @@
    "presidenteFoto": "presidentes/669.jpg"
   },
   {
+   "id": 1007,
+   "nome": "SÃO PAULO - ÁGUA FRIA/MANDAQUI/TREMEMBÉ",
+   "sigla": "AGF",
+   "codigoRIC": "C03420D4320AGF1007",
+   "situacao": 0,
+   "regiao": "C",
+   "email": "spaguafria@conseg.sp.gov.br",
+   "presidente": "SILVONEI AMARO",
+   "eleicao": "2021-04-19",
+   "homologacao": "2021-11-09",
+   "oficio": "OF. N° 946/2021",
+   "policiaCivil": {
+    "idDelegacia": 20120,
+    "delegacia": "20º D.P. AGUA FRIA",
+    "seccional": "DEL.SEC.4º NORTE",
+    "departamento": "DECAP"
+   },
+   "policiaMilitar": {
+    "idCompanhia": 503432000,
+    "companhia": "2.CIA PM",
+    "batalhao": "43.BPM/M",
+    "comando": "CPA/M-3"
+   },
+   "idMunicipio": 565,
+   "municipio": "SÃO PAULO",
+   "reunioes": [
+    {
+     "data": "2026-12-21T20:00:00",
+     "local": "COLÉGIO CEDOM",
+     "endereco": "AV. VOLUNTÁRIOS DA PÁTRIA, Nº 3422 - ALTO DE SANTANA/SANTANA - São Paulo",
+     "cep": "        ",
+     "online": false,
+     "link": null,
+     "pauta": null
+    }
+   ],
+   "diretoria": [
+    {
+     "nome": "SILVONEI AMARO",
+     "idCargo": 1,
+     "cargo": "Presidente"
+    },
+    {
+     "nome": "ROBERTA MAZZEI LAGE MOROTTE",
+     "idCargo": 2,
+     "cargo": "Vice-Presidente"
+    },
+    {
+     "nome": "JOAO PEDRO RIJO FERNANDS DOS SANTOS",
+     "idCargo": 3,
+     "cargo": "Primeiro Secretário"
+    },
+    {
+     "nome": "MARCO ANTONIO MIRANDA",
+     "idCargo": 4,
+     "cargo": "Segundo Secretário"
+    },
+    {
+     "nome": "FELIPE LEITE PANSANO",
+     "idCargo": 6,
+     "cargo": "Diretor Social"
+    },
+    {
+     "nome": "RUI MANOEL FREITAS",
+     "idCargo": 6,
+     "cargo": "Diretor Social"
+    },
+    {
+     "nome": "ANTÔNIO DUARTE EUZÉBIO FILHO",
+     "idCargo": 6,
+     "cargo": "Diretor Social"
+    }
+   ],
+   "presidenteFoto": null
+  },
+  {
    "id": 808,
    "nome": "SÃO PEDRO",
    "semDetalhe": true,
    "idMunicipio": 566,
    "municipio": "SÃO PEDRO",
-   "reunioes": [
-    {
-     "data": "2026-12-08T19:00:00",
-     "local": "ACISP - Associação Comercial",
-     "endereco": "Av. dos Imigrantes, Nº 231 - São Benedito - São Pedro",
-     "cep": "13520-00",
-     "online": false,
-     "link": null,
-     "pauta": "Assuntos diversos de Segurança Pública na Cidade."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "AGUINALDO DE OLIVEIRA DALMASO",
@@ -25250,17 +25894,7 @@
    },
    "idMunicipio": 572,
    "municipio": "SÃO VICENTE",
-   "reunioes": [
-    {
-     "data": "2026-12-01T18:30:00",
-     "local": "SEST/SENAT",
-     "endereco": "PRAÇA ADALBERTO PANZAN, Nº 151 - NÁUTICA III - São Vicente",
-     "cep": "        ",
-     "online": false,
-     "link": null,
-     "pauta": "Assuntos Gerais e Segurança Pública"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "DACIO ANTUNES AMARANTE",
@@ -25316,17 +25950,7 @@
    },
    "idMunicipio": 572,
    "municipio": "SÃO VICENTE",
-   "reunioes": [
-    {
-     "data": "2026-12-10T19:00:00",
-     "local": "Associação Empresarial e Comercial de São Vicente",
-     "endereco": "Rua Jacob Emmerich, Nº 1238 - Parque Bitaru - São Vicente",
-     "cep": "        ",
-     "online": false,
-     "link": null,
-     "pauta": "Reunião festiva de final de ano."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "WILSON CAETANO DE ARAUJO",
@@ -26122,17 +26746,7 @@
    },
    "idMunicipio": 618,
    "municipio": "TUIUTI",
-   "reunioes": [
-    {
-     "data": "2026-12-03T17:00:00",
-     "local": "Câmara Municipal",
-     "endereco": "Rua Zeferino de Lima, Nº 141 - Centro - Tuiuti",
-     "cep": "12930000",
-     "online": false,
-     "link": "https://goo.gl/maps/r8R6qgKG8aa3e6Kx9",
-     "pauta": "Leitura da ata Anterior -5.11.2026 Novos horários de ônibus gratuito em Tuiuti Palestra na escola Estadual Jose Tavares. Dr. Sebastião Bairro do Arraial som alto"
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "Lafaiete João Batista dos Santos",
@@ -26281,17 +26895,7 @@
    },
    "idMunicipio": 624,
    "municipio": "UBATUBA",
-   "reunioes": [
-    {
-     "data": "2026-11-30T19:00:00",
-     "local": "ACIU Associação Comercial de Ubatuba",
-     "endereco": "Rua Doutor Esteves da Silva, Nº 51 - Centro - Ubatuba",
-     "cep": "11690087",
-     "online": false,
-     "link": "https://www.google.com/maps/place/R.+Dr.+Esteves+da+Silva,+51+-+Centro,+Ubatuba+-+SP,+11690-087/@-23.4330429,-45.0891235,15z/data=!3m1!4b1!4m6!3m5!1s0x94cd5226ba9a569b:0x5862714d2b400b04!8m2!3d-23.433044!4d-45.0706694!16s%2Fg%2F11cnchj94s?entry=ttu&g_ep=EgoyMDI0MTExOS4yIKXMDSoASAFQAw%3D%3D",
-     "pauta": "Assuntos referentes à segurança pública local e às eleições do Conseg."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "ARTUR RODRIGUES D'ANGELO",
@@ -26403,7 +27007,17 @@
    },
    "idMunicipio": 628,
    "municipio": "URÂNIA",
-   "reunioes": [],
+   "reunioes": [
+    {
+     "data": "2026-12-18T17:00:00",
+     "local": "Ganha Tempo",
+     "endereco": "Av. Brasil , Nº 960 - Centro - Urânia",
+     "cep": "15760000",
+     "online": false,
+     "link": "https://www.google.com/maps/place/Detran.SP/@-20.247299,-50.6450617,19.33z/data=!4m6!3m5!1s0x94982d53e7d23173:0x493efa5b54dbd214!8m2!3d-20.2474013!4d-50.6445029!16s%2Fg%2F11hdnfk3vt?entry=ttu&g_ep=EgoyMDI0MTAxMy4wIKXMDSoASAFQAw%3D%3D",
+     "pauta": "BEBIDA E DIREÇÃO NAS FESTIVIDADES DE FINAL DE ANO"
+    }
+   ],
    "diretoria": [
     {
      "nome": "MARCOS ROGÉRIO GAVIOLI",
@@ -26571,17 +27185,7 @@
    },
    "idMunicipio": 640,
    "municipio": "VIRADOURO",
-   "reunioes": [
-    {
-     "data": "2026-11-30T19:00:00",
-     "local": "Câmara Municipal de Viradouro",
-     "endereco": "Praça Francisco Braça, Nº 23 - Centro - Viradouro",
-     "cep": "14740000",
-     "online": false,
-     "link": null,
-     "pauta": "Roubos, Furtos e Segurança Pública. Trânsito e Sinalização. Palavra Livre."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "GERALDO AGUIAR ROCHA",
@@ -26637,17 +27241,7 @@
    },
    "idMunicipio": 641,
    "municipio": "VISTA ALEGRE DO ALTO",
-   "reunioes": [
-    {
-     "data": "2026-12-07T18:00:00",
-     "local": "Câmara Municipal de Vista Alegre do Alto",
-     "endereco": "Rua Manoel Marques, Nº 127 - Centro - Vista Alegre do Alto",
-     "cep": "15920-00",
-     "online": false,
-     "link": "https://www.google.com/maps/place/C%C3%A2mara+Municipal+de+Vista+Alegre+do+Alto/@-21.1738929,-48.6302462,100m/data=!3m1!1e3!4m6!3m5!1s0x94b9515f515297cb:0x65b1b4e8ed96365e!8m2!3d-21.1739368!4d-48.6302008!16s%2Fg%2F1hm5_tsmn?entry=ttu&g_ep=EgoyMDI2MDUxMC4wIKXMDSoASAFQAw%3D%3D",
-     "pauta": "Pauta livre, com espaço aberto para discussão entre os presentes acerca de temas relacionados à segurança pública e às melhorias para o município."
-    }
-   ],
+   "reunioes": [],
    "diretoria": [
     {
      "nome": "MAURO FREITAS DE JESUS",
@@ -26872,15 +27466,6 @@
    "idMunicipio": 4,
    "municipio": "ÁGUAS DA PRATA",
    "reunioes": [
-    {
-     "data": "2026-12-01T10:00:00",
-     "local": "HOTEL ÁGUAS DA PRATA",
-     "endereco": "Avenida Washington Luiz, Nº 09 - Centro - Águas da Prata",
-     "cep": "13890003",
-     "online": false,
-     "link": null,
-     "pauta": null
-    },
     {
      "data": "2027-06-01T10:00:00",
      "local": "SAJ",
