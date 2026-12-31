@@ -23,7 +23,7 @@ Repositório público da APEP Brasil (Associação Poder Emana do Povo) com tudo
 ## Regras
 
 - Só conteúdo público. Nada de dados pessoais além do que o poder público já publica (dos presidentes dos CONSEGs, a foto que a SSP publica; dos demais cargos, só nome e cargo).
-- Sem fotos de crianças da família.
+- Sem fotos de crianças.
 - Obras com autor (livros, monografias, músicas) não são copiadas: só o título e o link da fonte.
 
 Mantido pela APEP Brasil, associação civil sem fins lucrativos e apartidária. Desenvolvido pela FlyComp Digital.
